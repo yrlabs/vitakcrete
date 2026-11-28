@@ -213,7 +213,7 @@ const projectsData = [
     ],
     media: [],
   },
-  {
+ {
     id: "11",
     slug: "cultvr",
     hoverTitle: "CULT VR",
@@ -221,10 +221,23 @@ const projectsData = [
     year: "2025",
     category: "Immersive experience / Public art",
     cover: getAsset("11-eeg.webp"),
-    description: [
-      "Resonance is a live experiment where brain activity shapes the environment in real time. Five participants sit on stage, their brainwaves projected as shifting states of focus, calm, or distraction. The audience witnesses these invisible patterns merge, fragment, and reform, creating a collective portrait of thought and feeling.",
+    blocks: [
+      {
+        type: "split",
+        label: "Brief",
+        body: "Resonance is a live experiment where brain activity shapes the environment in real time. Five participants sit on stage, their brainwaves projected as shifting states of focus, calm, or distraction. The audience witnesses these invisible patterns merge, fragment, and reform, creating a collective portrait of thought and feeling.",
+        media: {
+          src: "eeg-rnd1.mp4", 
+          kind: "video",      
+          alt: "generative digital art based on brainwaves",
+        },
+      },
+      {
+        type: "text",
+        label: "Method",
+        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was streamed, filtered, and mapped to generative visual parameters inside the dome, translating live cognitive states into responsive spatial projections.",
+      },
     ],
-    media: [],
   },
   {
     id: "12",
