@@ -240,19 +240,19 @@
 /* Editorial label + copy row (Brief / Method) */
 .textBlock {
   display: grid;
-  grid-template-columns: minmax(120px, 210px) minmax(0, 880px);
-  gap: 16px clamp(24px, 4vw, 56px);
-  align-items: start;
+  grid-template-columns: 150px 1fr; /* narrower left column so BRIEF sits closer to the text */
+  gap: clamp(16px, 3vw, 36px);
+  align-items: baseline;
 }
 
 .blockLabel {
-  font-family: var(--font-body);
-  font-size: 1rem;
-  font-weight: 500;
-  letter-spacing: 0.04em;
+  font-family: var(--font-heading, var(--font-body));
+  font-size: 1.15rem; /* up from the tiny label size — try 1.3rem if you want it even bolder */
+  font-weight: 600;
   text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.55);
-  margin: 8px 0 0;
+  letter-spacing: 0.06em;
+  color: #E8C547; /* swap to #F0D882 or #DDF247 to test other yellows */
+  margin: 0 0 12px 0;
 }
 
 .blockBody {
