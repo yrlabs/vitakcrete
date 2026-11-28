@@ -18,11 +18,27 @@ const projectsData = [
     year: "2026",
     category: "Live visuals / Media systems",
     cover: getAsset("01-gta-cardib.webp"),
-    description: [
-      "Celebrating the launch of the long-awaited GTA VI, over 5000 fans gathered at Mana Wynwood to enjoy a festival packed full of immersive live visuals, lighting and effects, with artists such as Cardi B, Travis Scott and Tainy bringing the sounds of Vice City to life. ",
-    ],
-    // Add extra subpage-only filenames (e.g. "01-detail.jpg", "01-video.mp4") or Vimeo/YouTube embed URLs below:
     media: [],
+    // Add extra subpage-only filenames (e.g. "01-detail.jpg", "01-video.mp4") or Vimeo/YouTube embed URLs below:
+    blocks: [
+      {
+        type: "text",
+        label: "Brief",
+        body: "Celebrating the launch of the long-awaited GTA VI, over 5000 fans gathered at Mana Wynwood to enjoy a festival packed full of immersive live visuals, lighting and effects, with artists such as Cardi B, Travis Scott and Tainy bringing the sounds of Vice City to life. ",
+      },
+      {
+        type: "media",
+        items: [
+          { src: "gta-previz1.mp4", kind: "video" },
+          { src: "gta-previz2.mp4", kind: "video" },
+        ],
+      },
+      {
+        type: "text",
+        label: "Method",
+        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Designed a dual-projector Hologauze projection rig powered by Panasonic RQ35K units, routed through a Datapath FX4 and redundant 50m HDMI and CAT6 signal paths from a dedicated 12U back-of-house media server rack synchronized with lighting and audio desks.",
+      },
+    ]
   },
   {
     id: "02",
@@ -32,9 +48,6 @@ const projectsData = [
     year: "2025",
     category: "Immersive experience / Brand activation",
     cover: getAsset("02-strangerthings-onelastadventure.webp"),
-    description: [
-      "Trinity Buoy Wharf transformed into an immersive Stranger Things theme park, hosting 2500 superfans who celebrated the final chapter of the iconic Netflix show. Holographic projections and physical sets brought scenes and characters to life.",
-    ],
     media: [],
     blocks: [
       {
