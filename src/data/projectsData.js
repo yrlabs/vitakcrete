@@ -247,10 +247,43 @@ const projectsData = [
     year: "2026",
     category: "Brand activation / Digital experience",
     cover: getAsset("12-espolon.webp"),
-    description: [
-      "Project description coming soon.",
+   blocks: [
+      {
+        type: "split",
+        label: "Brief",
+        body: "An interactive AR photo-booth app created for Espolòn Tequila. Users step in front of the camera to capture live face-tracked calavera portraits, personalize their shots with custom frames and brand slogans to send straight to their inbox.",
+        media: {
+          src: "espolon-app1.mp4",
+          kind: "video",
+          alt: "Espolòn app vertical walkthrough",
+        },
+      },
+      {
+        type: "media",
+        items: [
+          {
+            src: "espolon-app2.mp4",
+            kind: "video",
+            alt: "Espolòn app interaction",
+          },
+          {
+            src: "espolon-eyes1.webp",
+            kind: "image",
+            alt: "Photo app with calavera filter",
+          },
+          {
+            src: "espolon-eyes2.webp",
+            kind: "image",
+            alt: "Photo app with calavera filter",
+          },
+        ],
+      },
+      {
+        type: "text",
+        label: "Method",
+        body: "Your Espolòn Method text goes here.",
+      },
     ],
-    media: [],
   },
   {
     id: "13",
