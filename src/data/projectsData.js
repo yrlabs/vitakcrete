@@ -62,6 +62,7 @@ const projectsData = [
     year: "2025",
     category: "Immersive experience / Brand activation",
     cover: getAsset("02-strangerthings-onelastadventure.webp"),
+    coverVideo: getAsset("strangerthings-cover.mp4"),
     media: [],
     blocks: [
       {
