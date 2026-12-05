@@ -17,7 +17,7 @@ const projectsData = [
     fullTitle: "Grand Theft Auto VI: The Festival",
     year: "2026",
     category: "Live visuals / Media systems",
-    cover: getAsset("01-gta-cardib.webp"),
+    cover: getAsset("gta-previz1.mp4"),
     media: [],
     // Add extra subpage-only filenames (e.g. "01-detail.jpg", "01-video.mp4") or Vimeo/YouTube embed URLs below:
     blocks: [
