@@ -1,27 +1,44 @@
 .overlay {
   position: fixed;
   inset: 0;
-  background: rgba(0, 0, 0, 0.85);
+  background: rgba(0, 0, 0, 0.88);
   display: flex;
   justify-content: center;
   align-items: center;
   z-index: 1000;
-  overflow: hidden;
+  padding: 2vw;
 }
 
-.timecode {
+.display {
   width: 96vw;
-  text-align: center;
-  font-family: ui-monospace, "SF Mono", "Courier New", monospace;
-  font-size: clamp(3rem, 17.5vw, 22rem);
-  font-weight: 700;
-  line-height: 1;
-  letter-spacing: -0.02em;
-  font-variant-numeric: tabular-nums; /* keeps 0 and 1 locked in place without horizontal jitter */
-  color: #ff2b2b;
-  text-shadow:
-    0 0 18px rgba(255, 43, 43, 0.55),
-    0 0 48px rgba(255, 43, 43, 0.25);
-  user-select: none;
-  white-space: nowrap;
+  max-height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2vw;
+}
+
+.digit {
+  flex: 1 1 0;
+  width: 100%;
+  height: auto;
+  max-height: 75vh;
+  overflow: visible;
+}
+
+.colon {
+  flex: 0.36 1 0;
+  width: 100%;
+  height: auto;
+  max-height: 75vh;
+  overflow: visible;
+}
+
+.on {
+  fill: #ff2b2b;
+  filter: drop-shadow(0 0 10px rgba(255, 43, 43, 0.65));
+}
+
+.off {
+  fill: rgba(255, 43, 43, 0.1);
 }
