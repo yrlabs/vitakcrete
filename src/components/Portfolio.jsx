@@ -71,9 +71,10 @@ function Portfolio() {
 }
 
 function MediaWrapper({ project }) {
-  const { slug, cover, hoverTitle } = project;
+  const { slug, cover, coverVideo, hoverTitle } = project;
+  const mediaSrc = coverVideo || cover;
   const isVideo =
-    typeof cover === "string" && cover.toLowerCase().endsWith(".mp4");
+    typeof mediaSrc === "string" && mediaSrc.toLowerCase().endsWith(".mp4");
 
   return (
     <motion.div
@@ -87,7 +88,8 @@ function MediaWrapper({ project }) {
       <Link to={`/work/${slug}`} className={PortfolioCSS.cardLink}>
         {isVideo ? (
           <video
-            src={cover}
+            src={mediaSrc}
+            poster={coverVideo ? cover : undefined}
             className={PortfolioCSS.image}
             autoPlay
             loop
