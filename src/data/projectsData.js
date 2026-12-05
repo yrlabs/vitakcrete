@@ -131,10 +131,36 @@ const projectsData = [
     year: "2025",
     category: "Live visuals / Brand activation",
     cover: getAsset("05-hugoboss.webp"),
-    description: [
-      "Project description coming soon.",
-    ],
-    media: [],
+     blocks: [
+      {
+        type: "text",
+        label: "Brief",
+        body: "Using cutting-edge technologies reflecting James's every-evolving music, bringing AI-powered generative visuals, lighting and laser works to global audiences. Optimised for venues of all scale across the world.",
+      },
+      {
+        type: "media",
+        items: [
+          {
+            src: "boss-intro.mp4",
+            kind: "video",
+          },
+        ],
+      },
+      {
+        type: "text",
+        label: "Method",
+        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Engineered scalable live visual playback and real-time cueing across arena and festival stages, adapting aspect ratios, LED wall/projection feeds, and show control workflows between tour stops.",
+      },
+       {
+         type: "media",
+         items: [
+           {
+             src: "boss-lines1.mp4",
+             kind: "video",
+           },
+           ],
+       },
+       ],
   },
   /* --- READY SLOTS FOR PROJECTS 06 & 07 (Uncomment when uploaded) ---
   {
