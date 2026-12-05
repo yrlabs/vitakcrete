@@ -49,7 +49,7 @@ function Loader() {
   useEffect(() => {
     const interval = setInterval(() => {
       setBits(makeBits());
-    }, 70); // speed in ms
+    }, 70);
 
     return () => clearInterval(interval);
   }, []);
@@ -66,6 +66,7 @@ function Loader() {
         <SevenSegmentDigit value={bits[4]} />
         <SevenSegmentDigit value={bits[5]} />
       </div>
+      <p className={styles.name}>Youngjun Chang</p>
     </div>
   );
 }
