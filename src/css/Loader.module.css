@@ -11,37 +11,35 @@
 }
 
 .loader {
-  position: relative;
-  width: 52px;
-  height: 52px;
+  width: 64px;
+  height: 64px;
   border: 2px solid #E8C547;
-  animation: flipOuter 2s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+  box-shadow:
+    3px 0 12px rgba(232, 197, 71, 0.45),
+    -3px 0 12px rgba(90, 220, 255, 0.35);
+  animation: morph 2.4s ease-in-out infinite, spin 4s linear infinite;
 }
 
-.loader::after {
-  content: "";
-  position: absolute;
-  inset: 8px;
-  border: 2px solid #ffffff;
-  animation: flipInner 2s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+@keyframes morph {
+  0%, 100% { border-radius: 62% 38% 46% 54% / 60% 63% 37% 40%; }
+  33%      { border-radius: 35% 65% 70% 30% / 45% 35% 65% 55%; }
+  66%      { border-radius: 72% 28% 34% 66% / 58% 72% 28% 42%; }
 }
 
-@keyframes flipOuter {
-  0%   { transform: perspective(140px) rotateX(0deg) rotateY(0deg); }
-  50%  { transform: perspective(140px) rotateX(-180deg) rotateY(0deg); }
-  100% { transform: perspective(140px) rotateX(-180deg) rotateY(-180deg); }
-}
-
-@keyframes flipInner {
-  0%   { transform: perspective(140px) rotateY(0deg) rotateX(0deg); }
-  50%  { transform: perspective(140px) rotateY(180deg) rotateX(0deg); }
-  100% { transform: perspective(140px) rotateY(180deg) rotateX(180deg); }
+@keyframes spin {
+  to { transform: rotate(360deg); }
 }
 
 .text {
   margin-top: 28px;
-  color: rgba(255, 255, 255, 0.75);
+  color: #E8C547;
   font-size: 12px;
   letter-spacing: 0.25em;
   text-transform: uppercase;
+  animation: pulseText 1.6s ease-in-out infinite;
+}
+
+@keyframes pulseText {
+  0%, 100% { opacity: 0.35; }
+  50%      { opacity: 1; }
 }
