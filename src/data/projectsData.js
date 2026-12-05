@@ -164,30 +164,56 @@ const projectsData = [
        },
        ],
   },
-  /* --- READY SLOTS FOR PROJECTS 06 & 07 (Uncomment when uploaded) ---
+ 
   {
     id: "06",
-    slug: "manchester-airport",
-    hoverTitle: "MANCHESTER AIRPORT VIP LOUNGE",
-    fullTitle: "Project 06 Elaborated Title",
+    slug: "art-basel-awards",
+    hoverTitle: "ART BASEL AWARDS",
+    fullTitle: "Art Basel Awards 2025",
     year: "2025",
-    category: "Category",
-    cover: getAsset("06-filename.webp"),
-    description: ["Project description coming soon."],
-    media: [],
+    category: "Live visuals",
+    cover: getAsset("06-aba-miami.webp"),
+    coverVideo: getAsset("aba-miami-cover.mp4"),
+     blocks: [
+      {
+        type: "text",
+        label: "Brief",
+        body: "tbc",
+      },
+       {
+        type: "media",
+        items: [
+          {
+            src: "aba-miami-previz.mp4",
+            kind: "video",
+          },
+        ],
+      },
+       {
+        type: "text",
+        label: "Method",
+        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Engineered scalable live visual playback and real-time cueing across arena and festival stages, adapting aspect ratios, LED wall/projection feeds, and show control workflows between tour stops.",
+       }
+       ]
   },
   {
     id: "07",
     slug: "spotify-hq",
-    hoverTitle: "AMSTERDAM SPOTIFY HQ",
-    fullTitle: "Project 07 Elaborated Title",
-    year: "2025",
-    category: "Category",
-    cover: getAsset("07-filename.webp"),
-    description: ["Project description coming soon."],
+    hoverTitle: "SPOTIFY HQ AMSTERDAM",
+    fullTitle: "Spotify HQ Amsterdam Welcome Space",
+    year: "2026",
+    category: "Immersive experinece",
+    cover: getAsset("07-spotifyhq.webp"),
+    coverVideo: getAsset("spotifyhq-cover.mp4"),
     media: [],
+    blocks: [
+      {
+        type: "text",
+        label: "Brief",
+        body: "Revamping spotify hq amsterdam dull to greatness.",
+      },
+  ]
   },
-  --------------------------------------------------------------------- */
   {
     id: "08",
     slug: "nissan",
@@ -341,12 +367,12 @@ const projectsData = [
   },
   {
     id: "14",
-    slug: "aba-miami",
-    hoverTitle: "ART BASEL MIAMI",
-    fullTitle: "ART BASEL AWARDS",
+    slug: "manchester-airport",
+    hoverTitle: "MANCHESTER AIRPORT",
+    fullTitle: "Manchester Airport VIP Lounge",
     year: "2026",
-    category: "Live visuals",
-    cover: getAsset("14-aba-miami.webp"),
+    category: "Public art",
+    cover: getAsset("14-manchesterairport.webp"),
     description: [
       "Project description coming soon.",
     ],
@@ -354,7 +380,7 @@ const projectsData = [
   },
   {
     id: "15",
-    slug: "harrods",
+    slug: "harrods-windows",
     hoverTitle: "HARRODS CHRISTMAS WINDOWS",
     fullTitle: "Harrods Christmas Displays 2023",
     year: "2023",
