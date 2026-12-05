@@ -18,7 +18,7 @@ const projectsData = [
     year: "2026",
     category: "Live visuals / Media systems",
     cover: getAsset("01-gta-cardib.webp"),
-    coverVideo: getAsset("gta-previztravis.mp4"),
+    coverVideo: getAsset("gta-previz2.mp4"),
     media: [],
     // Add extra subpage-only filenames (e.g. "01-detail.jpg", "01-video.mp4") or Vimeo/YouTube embed URLs below:
     blocks: [
@@ -31,7 +31,7 @@ const projectsData = [
         type: "media",
         items: [
           { src: "gta-previz1.mp4", kind: "video" },
-          { src: "gta-previz2.mp4", kind: "video" },
+          { src: "gta-previztravis.mp4", kind: "video" },
         ],
       },
       {
