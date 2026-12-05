@@ -38,6 +38,18 @@ const projectsData = [
         label: "Method",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Designed a dual-projector Hologauze projection rig powered by Panasonic RQ35K units, routed through a Datapath FX4 and redundant 50m HDMI and CAT6 signal paths from a dedicated 12U back-of-house media server rack synchronized with lighting and audio desks.",
       },
+      {
+        type: "media",
+        items: [
+          { src: "gta-travisscott.jpg", kind: "image" },
+          }
+      {
+        type: "media",
+        items: [
+          { src: "gta-previzjustice.mp4", kind: "video" },
+          { src: "gta-justice.mp4", kind: "video" },
+        ],
+      },
     ]
   },
   {
