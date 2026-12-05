@@ -42,7 +42,8 @@ const projectsData = [
         type: "media",
         items: [
           { src: "gta-travisscott.jpg", kind: "image" },
-          }
+          ]
+      },
       {
         type: "media",
         items: [
