@@ -184,7 +184,7 @@ const projectsData = [
     hoverTitle: "ART BASEL AWARDS",
     fullTitle: "Art Basel Awards 2025",
     year: "2025",
-    category: "Live visuals",
+    category: "Live visuals / Media systems",
     cover: getAsset("06-aba-miami.webp"),
     coverVideo: getAsset("aba-miami-cover.mp4"),
      blocks: [
@@ -430,7 +430,7 @@ const projectsData = [
     hoverTitle: "HARRODS CHRISTMAS WINDOWS",
     fullTitle: "Harrods Christmas Displays 2023",
     year: "2023",
-    category: "Public art / Brand experience",
+    category: "Public art / Brand activation",
     cover: getAsset("15-harrods.webp"),
     blocks: [
       {
@@ -493,7 +493,7 @@ const projectsData = [
     hoverTitle: "JO MALONE LONDON",
     fullTitle: "Jo Malone Christmas Windows 2025",
     year: "2025",
-    category: "Brand experience",
+    category: "Brand activation",
     cover: getAsset("18-jomalone.webp"),
     blocks: [
       {
@@ -556,7 +556,7 @@ const projectsData = [
     hoverTitle: "PRINTWORKS X TRICK",
     fullTitle: "Trick label presenting at Printworks",
     year: "2023",
-    category: "Live visuals",
+    category: "Live visuals / Media systems",
     cover: getAsset("21-printworks.webp"),
      blocks: [
       {
