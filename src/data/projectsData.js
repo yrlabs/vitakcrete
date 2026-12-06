@@ -120,10 +120,22 @@ const projectsData = [
     year: "2024",
     category: "Immersive experience / Public art",
     cover: getAsset("04-hyperdrive.webp"),
-    description: [
-      "Hyperdrive took over the main stage of 2024 Seoul Light Festival, welcoming the public to experience 360° binaural sound, sensory effects, and theatrical design.",
-    ],
     media: [],
+    blocks: [
+      {
+        type: "text",
+        label: "Brief",
+        body: "{
+        type: "text",
+        label: "Method",
+        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Designed a dual-projector Hologauze projection rig powered by Panasonic RQ35K units, routed through a Datapath FX4 and redundant 50m HDMI and CAT6 signal paths from a dedicated 12U back-of-house media server rack synchronized with lighting and audio desks.",
+      },",
+      },
+      {
+        type: "text",
+        label: "Method",
+        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Designed a dual-projector Hologauze projection rig powered by Panasonic RQ35K units, routed through a Datapath FX4 and redundant 50m HDMI and CAT6 signal paths from a dedicated 12U back-of-house media server rack synchronized with lighting and audio desks.",
+      },
   },
   {
     id: "05",
@@ -178,7 +190,7 @@ const projectsData = [
       {
         type: "text",
         label: "Brief",
-        body: "tbc",
+        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
       },
        {
         type: "media",
@@ -210,7 +222,12 @@ const projectsData = [
       {
         type: "text",
         label: "Brief",
-        body: "Revamping spotify hq amsterdam dull to greatness.",
+        body: "Revamping spotify hq amsterdam dull to greatness. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
+      },
+      {
+        type: "text",
+        label: "Method",
+        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Engineered scalable live visual playback and real-time cueing across arena and festival stages, adapting aspect ratios, LED wall/projection feeds, and show control workflows between tour stops.",
       },
   ]
   },
@@ -222,10 +239,19 @@ const projectsData = [
     year: "2024",
     category: "Immersive experience / Brand activation",
     cover: getAsset("08-nissan.webp"),
-    description: [
-      "To celebrate Nissan's 100,000 e-POWER vehicle sales milestone in Europe, stunning visuals reflecting the creativity and engineering genius of Nissan's Qashqai and X-Trail models were projected onto the vehicles.",
-    ],
     media: [],
+    blocks: [
+      {
+        type: "text",
+        label: "Brief",
+        body: "Revamping spotify hq amsterdam dull to greatness. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
+      },
+      {
+        type: "text",
+        label: "Method",
+        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Engineered scalable live visual playback and real-time cueing across arena and festival stages, adapting aspect ratios, LED wall/projection feeds, and show control workflows between tour stops.",
+      },
+  ]
   },
   {
     id: "09",
@@ -275,10 +301,20 @@ const projectsData = [
     year: "2026",
     category: "Live visuals / Media systems",
     cover: getAsset("10-theks-leeds.webp"),
-    description: [
-      "Project description coming soon.",
-    ],
     media: [],
+    media: [],
+    blocks: [
+      {
+        type: "text",
+        label: "Brief",
+        body: "Revamping spotify hq amsterdam dull to greatness. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
+      },
+      {
+        type: "text",
+        label: "Method",
+        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Engineered scalable live visual playback and real-time cueing across arena and festival stages, adapting aspect ratios, LED wall/projection feeds, and show control workflows between tour stops.",
+      },
+  ]
   },
  {
     id: "11",
@@ -293,11 +329,6 @@ const projectsData = [
         type: "split",
         label: "Brief",
         body: "Resonance is a live experiment where brain activity shapes the environment in real time. Five participants sit on stage, their brainwaves projected as shifting states of focus, calm, or distraction. The audience witnesses these invisible patterns merge, fragment, and reform, creating a collective portrait of thought and feeling.",
-        media: {
-          src: "eeg-rnd1.mp4", 
-          kind: "video",      
-          alt: "generative digital art based on brainwaves",
-        },
       },
       {
         type: "text",
@@ -348,7 +379,7 @@ const projectsData = [
       {
         type: "text",
         label: "Method",
-        body: "Your Espolòn Method text goes here.",
+        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
       },
     ],
   },
@@ -360,10 +391,18 @@ const projectsData = [
     year: "2025",
     category: "Public art / Immersive experience",
     cover: getAsset("13-sxsw.webp"),
-    description: [
-      "Responsive digital art that responded to breath, motion, light, and sound. Each piece challenges the boundary between space and sensation",
+   blocks: [
+      {
+        type: "split",
+        label: "Brief",
+        body: "Wind sensor for publis to sexdnjnflnzglkzjgklnglm  blxklkmhm, patterns merge, fragment, and reform, creating a collective portrait of thought and feeling.",
+      },
+      {
+        type: "text",
+        label: "Method",
+        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was streamed, filtered, and mapped to generative visual parameters inside the dome, translating live cognitive states into responsive spatial projections.",
+      },
     ],
-    media: [],
   },
   {
     id: "14",
@@ -373,10 +412,18 @@ const projectsData = [
     year: "2026",
     category: "Public art",
     cover: getAsset("14-manchesterairport.webp"),
-    description: [
-      "Project description coming soon.",
+    blocks: [
+      {
+        type: "split",
+        label: "Brief",
+        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
+      },
+      {
+        type: "text",
+        label: "Method",
+        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was streamed, filtered, and mapped to generative visual parameters inside the dome, translating live cognitive states into responsive spatial projections.",
+      },
     ],
-    media: [],
   },
   {
     id: "15",
@@ -386,10 +433,18 @@ const projectsData = [
     year: "2023",
     category: "Public art / Brand experience",
     cover: getAsset("15-harrods.webp"),
-    description: [
-      "Project description coming soon.",
+    blocks: [
+      {
+        type: "split",
+        label: "Brief",
+        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
+      },
+      {
+        type: "text",
+        label: "Method",
+        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was streamed, filtered, and mapped to generative visual parameters inside the dome, translating live cognitive states into responsive spatial projections.",
+      },
     ],
-    media: [],
   },
   {
     id: "16",
@@ -399,10 +454,18 @@ const projectsData = [
     year: "2024, 2025",
     category: "Immersive Environment / Theatre design",
     cover: getAsset("16-lapland.webp"),
-    description: [
-      "Project description coming soon.",
+    blocks: [
+      {
+        type: "split",
+        label: "Brief",
+        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
+      },
+      {
+        type: "text",
+        label: "Method",
+        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was streamed, filtered, and mapped to generative visual parameters inside the dome, translating live cognitive states into responsive spatial projections.",
+      },
     ],
-    media: [],
   },
   {
     id: "17",
@@ -412,10 +475,18 @@ const projectsData = [
     year: "2026",
     category: "Live visuals / Media systems",
     cover: getAsset("17-boiler-clubshy.webp"),
-    description: [
-      "Project description coming soon.",
+      blocks: [
+      {
+        type: "split",
+        label: "Brief",
+        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
+      },
+      {
+        type: "text",
+        label: "Method",
+        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was streamed, filtered, and mapped to generative visual parameters inside the dome, translating live cognitive states into responsive spatial projections.",
+      },
     ],
-    media: [],
   },
   {
     id: "18",
@@ -425,10 +496,18 @@ const projectsData = [
     year: "2025",
     category: "Brand experience",
     cover: getAsset("18-jomalone.webp"),
-    description: [
-      "Project description coming soon.",
+    blocks: [
+      {
+        type: "split",
+        label: "Brief",
+        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
+      },
+      {
+        type: "text",
+        label: "Method",
+        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was streamed, filtered, and mapped to generative visual parameters inside the dome, translating live cognitive states into responsive spatial projections.",
+      },
     ],
-    media: [],
   },
   {
     id: "19",
@@ -438,10 +517,18 @@ const projectsData = [
     year: "2023",
     category: "Live visuals / Media systems",
     cover: getAsset("19-boiler-burgess.webp"),
-    description: [
-      "Project description coming soon.",
+      blocks: [
+      {
+        type: "split",
+        label: "Brief",
+        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
+      },
+      {
+        type: "text",
+        label: "Method",
+        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was streamed, filtered, and mapped to generative visual parameters inside the dome, translating live cognitive states into responsive spatial projections.",
+      },
     ],
-    media: [],
   },
   {
     id: "20",
@@ -451,10 +538,18 @@ const projectsData = [
     year: "2023",
     category: "Brand activation / Immersive experience",
     cover: getAsset("20-icespice.webp"),
-    description: [
-      "Project description coming soon.",
+      blocks: [
+      {
+        type: "split",
+        label: "Brief",
+        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
+      },
+      {
+        type: "text",
+        label: "Method",
+        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was streamed, filtered, and mapped to generative visual parameters inside the dome, translating live cognitive states into responsive spatial projections.",
+      },
     ],
-    media: [],
   },
   {
     id: "21",
@@ -464,10 +559,18 @@ const projectsData = [
     year: "2023",
     category: "Live visuals",
     cover: getAsset("21-printworks.webp"),
-    description: [
-      "Project description coming soon.",
+     blocks: [
+      {
+        type: "split",
+        label: "Brief",
+        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
+      },
+      {
+        type: "text",
+        label: "Method",
+        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was streamed, filtered, and mapped to generative visual parameters inside the dome, translating live cognitive states into responsive spatial projections.",
+      },
     ],
-    media: [],
   },
 ];
 
