@@ -146,16 +146,16 @@ const projectsData = [
     media: [],
      blocks: [
       {
-        type: "text",
-        label: "Brief",
-        body: "Using cutting-edge technologies reflecting James's every-evolving music, bringing AI-powered generative visuals, lighting and laser works to global audiences. Optimised for venues of all scale across the world.",
-      },
-      {
         type: "media",
         items: [
           { src: "boss-intro.mp4", kind: "video" },
-          { src: "boss-still.jpg", kind: "image", alt: "A large wrap-around projection in a dark venue with a bar in the foreground." },
         ],
+      },
+        {
+        type: "split",
+        label: "Brief",
+        body: "An interactive AR photo-booth app created for Espolòn Tequila. Users step in front of the camera to capture live face-tracked calavera portraits, personalize their shots with custom frames and brand slogans to send straight to their inbox.",
+        media: { src: "boss-still.jpg", kind: "image", alt: "A large wrap-around projection in a dark venue with a bar in the foreground." },
       },
       {
         type: "text",
@@ -166,11 +166,6 @@ const projectsData = [
          type: "media",
          items: [
            { src: "boss-lines1.mp4", kind: "video" }
-           ],
-       },
-       {
-         type: "media",
-         items: [
            { src: "boss-still1.jpg", kind: "image" }
            ],
        },
