@@ -154,7 +154,7 @@ const projectsData = [
         {
         type: "split",
         label: "Brief",
-        body: "An interactive AR photo-booth app created for Espolòn Tequila. Users step in front of the camera to capture live face-tracked calavera portraits, personalize their shots with custom frames and brand slogans to send straight to their inbox.",
+        body: "hgg jhkhoiuolknlk lhlgjfufuytiukb kjhouoj;l;lm lihlihio",
         media: { src: "boss-still.jpg", kind: "image", alt: "A large wrap-around projection in a dark venue with a bar in the foreground." },
       },
       {
@@ -165,7 +165,7 @@ const projectsData = [
        {
          type: "media",
          items: [
-           { src: "boss-lines1.mp4", kind: "video" }
+           { src: "boss-lines1.mp4", kind: "video" },
            { src: "boss-still1.jpg", kind: "image" }
            ],
        },
