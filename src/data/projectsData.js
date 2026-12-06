@@ -125,7 +125,7 @@ const projectsData = [
       {
         type: "text",
         label: "Brief",
-        body: "{
+        body: {
         type: "text",
         label: "Method",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Designed a dual-projector Hologauze projection rig powered by Panasonic RQ35K units, routed through a Datapath FX4 and redundant 50m HDMI and CAT6 signal paths from a dedicated 12U back-of-house media server rack synchronized with lighting and audio desks.",
@@ -136,6 +136,7 @@ const projectsData = [
         label: "Method",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Designed a dual-projector Hologauze projection rig powered by Panasonic RQ35K units, routed through a Datapath FX4 and redundant 50m HDMI and CAT6 signal paths from a dedicated 12U back-of-house media server rack synchronized with lighting and audio desks.",
       },
+      ]
   },
   {
     id: "05",
@@ -214,7 +215,7 @@ const projectsData = [
     hoverTitle: "SPOTIFY HQ AMSTERDAM",
     fullTitle: "Spotify HQ Amsterdam Welcome Space",
     year: "2026",
-    category: "Immersive experinece",
+    category: "Immersive experience",
     cover: getAsset("07-spotifyhq.webp"),
     coverVideo: getAsset("spotifyhq-cover.mp4"),
     media: [],
@@ -301,8 +302,6 @@ const projectsData = [
     year: "2026",
     category: "Live visuals / Media systems",
     cover: getAsset("10-theks-leeds.webp"),
-    media: [],
-    media: [],
     blocks: [
       {
         type: "text",
