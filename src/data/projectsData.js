@@ -124,12 +124,8 @@ const projectsData = [
     blocks: [
       {
         type: "text",
-        label: "Brief",
-        body: {
-        type: "text",
         label: "Method",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Designed a dual-projector Hologauze projection rig powered by Panasonic RQ35K units, routed through a Datapath FX4 and redundant 50m HDMI and CAT6 signal paths from a dedicated 12U back-of-house media server rack synchronized with lighting and audio desks.",
-      },
       },
       {
         type: "text",
@@ -146,6 +142,7 @@ const projectsData = [
     year: "2025",
     category: "Live visuals / Brand activation",
     cover: getAsset("05-hugoboss.webp"),
+    media: [],
      blocks: [
       {
         type: "text",
@@ -187,6 +184,7 @@ const projectsData = [
     category: "Live visuals / Media systems",
     cover: getAsset("06-aba-miami.webp"),
     coverVideo: getAsset("aba-miami-cover.mp4"),
+    media: [],
      blocks: [
       {
         type: "text",
@@ -262,6 +260,7 @@ const projectsData = [
     year: "2025, 2024",
     category: "Live visuals / Media systems",
     cover: getAsset("09-james.webp"),
+    media: [],
     blocks: [
       {
         type: "text",
@@ -302,6 +301,7 @@ const projectsData = [
     year: "2026",
     category: "Live visuals / Media systems",
     cover: getAsset("10-theks-leeds.webp"),
+    media: [],
     blocks: [
       {
         type: "text",
@@ -323,6 +323,7 @@ const projectsData = [
     year: "2025",
     category: "Immersive experience / Public art",
     cover: getAsset("11-eeg.webp"),
+    media: [],
     blocks: [
       {
         type: "text",
@@ -344,6 +345,7 @@ const projectsData = [
     year: "2026",
     category: "Brand activation / Digital experience",
     cover: getAsset("12-espolon.webp"),
+    media: [],
    blocks: [
       {
         type: "split",
@@ -390,6 +392,7 @@ const projectsData = [
     year: "2025",
     category: "Public art / Immersive experience",
     cover: getAsset("13-sxsw.webp"),
+    media: [],
    blocks: [
       {
         type: "text",
@@ -432,6 +435,7 @@ const projectsData = [
     year: "2023",
     category: "Public art / Brand activation",
     cover: getAsset("15-harrods.webp"),
+    media: [],
     blocks: [
       {
         type: "text",
@@ -453,6 +457,7 @@ const projectsData = [
     year: "2024, 2025",
     category: "Immersive Environment / Theatre design",
     cover: getAsset("16-lapland.webp"),
+    media: [],
     blocks: [
       {
         type: "text",
@@ -474,6 +479,7 @@ const projectsData = [
     year: "2026",
     category: "Live visuals / Media systems",
     cover: getAsset("17-boiler-clubshy.webp"),
+    media: [],
       blocks: [
       {
         type: "text",
@@ -495,6 +501,7 @@ const projectsData = [
     year: "2025",
     category: "Brand activation",
     cover: getAsset("18-jomalone.webp"),
+    media: [],
     blocks: [
       {
         type: "text",
@@ -516,6 +523,7 @@ const projectsData = [
     year: "2023",
     category: "Live visuals / Media systems",
     cover: getAsset("19-boiler-burgess.webp"),
+    media: [],
       blocks: [
       {
         type: "text",
@@ -537,6 +545,7 @@ const projectsData = [
     year: "2023",
     category: "Brand activation / Immersive experience",
     cover: getAsset("20-icespice.webp"),
+    media: [],
       blocks: [
       {
         type: "text",
@@ -558,6 +567,7 @@ const projectsData = [
     year: "2023",
     category: "Live visuals / Media systems",
     cover: getAsset("21-printworks.webp"),
+    media: [],
      blocks: [
       {
         type: "text",
