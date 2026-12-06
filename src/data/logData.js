@@ -1,11 +1,22 @@
 const logEntries = [
   {
-    slug: "touchdesigner-london-meetup",
+    slug: "touchdesigner-london",
     year: "2025",
     context: "Presentation · TouchDesigner London Summer 2025",
     title: "Projection Simulator with TouchDesigner",
     summary:
       "An invited session demonstrating a previsualization, prototyping, and live show planning tool I developed with TouchDesigner.",
+    paragraphs: [
+      "During the first ever official TouchDesigner event in London, I shared a breakdown of the projection simulator tool I developed as part of the research and design project commissioned by the Ministry of Culture, Sports and Tourism of South Korea.",
+    ],
+  },
+  {
+    slug: "drawing-performance",
+    year: "2024-25",
+    context: "Workshop · Collaboration",
+    title: "Movement and Creative Technology: Drawing Performance Project",
+    summary:
+      "A collaborative creative session exploring generative art through body movement and technology.",
     paragraphs: [
       "During the first ever official TouchDesigner event in London, I shared a breakdown of the projection simulator tool I developed as part of the research and design project commissioned by the Ministry of Culture, Sports and Tourism of South Korea.",
     ],
