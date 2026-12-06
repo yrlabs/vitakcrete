@@ -33,6 +33,18 @@ const logEntries = [
       "Participants explored cue-driven generative environments, live performer tracking, and collaborative workflows between lighting designers, scenographers, and media technologists.",
     ],
   },
+  {
+    slug: "sedition",
+    year: "2023",
+    context: "Presentation · Interview",
+    title: "Sedition",
+    summary:
+      "An in-depth interview following the launch of my works on Sedition, a global auction platform for digital art.",
+    paragraphs: [
+      "Presented at the Association of British Theatre Technicians (ABTT), this session bridged the gap between conventional stage management workflows and node-based real-time media servers.",
+      "Participants explored cue-driven generative environments, live performer tracking, and collaborative workflows between lighting designers, scenographers, and media technologists.",
+    ],
+  },
 ];
 
 export default logEntries;
