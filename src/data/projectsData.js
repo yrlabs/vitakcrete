@@ -325,7 +325,7 @@ const projectsData = [
     cover: getAsset("11-eeg.webp"),
     blocks: [
       {
-        type: "split",
+        type: "text",
         label: "Brief",
         body: "Resonance is a live experiment where brain activity shapes the environment in real time. Five participants sit on stage, their brainwaves projected as shifting states of focus, calm, or distraction. The audience witnesses these invisible patterns merge, fragment, and reform, creating a collective portrait of thought and feeling.",
       },
@@ -392,7 +392,7 @@ const projectsData = [
     cover: getAsset("13-sxsw.webp"),
    blocks: [
       {
-        type: "split",
+        type: "text",
         label: "Brief",
         body: "Wind sensor for publis to sexdnjnflnzglkzjgklnglm  blxklkmhm, patterns merge, fragment, and reform, creating a collective portrait of thought and feeling.",
       },
@@ -413,7 +413,7 @@ const projectsData = [
     cover: getAsset("14-manchesterairport.webp"),
     blocks: [
       {
-        type: "split",
+        type: "text",
         label: "Brief",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
       },
@@ -434,7 +434,7 @@ const projectsData = [
     cover: getAsset("15-harrods.webp"),
     blocks: [
       {
-        type: "split",
+        type: "text",
         label: "Brief",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
       },
@@ -455,7 +455,7 @@ const projectsData = [
     cover: getAsset("16-lapland.webp"),
     blocks: [
       {
-        type: "split",
+        type: "text",
         label: "Brief",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
       },
@@ -476,7 +476,7 @@ const projectsData = [
     cover: getAsset("17-boiler-clubshy.webp"),
       blocks: [
       {
-        type: "split",
+        type: "text",
         label: "Brief",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
       },
@@ -497,7 +497,7 @@ const projectsData = [
     cover: getAsset("18-jomalone.webp"),
     blocks: [
       {
-        type: "split",
+        type: "text",
         label: "Brief",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
       },
@@ -518,7 +518,7 @@ const projectsData = [
     cover: getAsset("19-boiler-burgess.webp"),
       blocks: [
       {
-        type: "split",
+        type: "text",
         label: "Brief",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
       },
@@ -539,7 +539,7 @@ const projectsData = [
     cover: getAsset("20-icespice.webp"),
       blocks: [
       {
-        type: "split",
+        type: "text",
         label: "Brief",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
       },
@@ -560,7 +560,7 @@ const projectsData = [
     cover: getAsset("21-printworks.webp"),
      blocks: [
       {
-        type: "split",
+        type: "text",
         label: "Brief",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
       },
