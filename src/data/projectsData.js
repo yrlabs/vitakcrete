@@ -142,6 +142,7 @@ const projectsData = [
     year: "2025",
     category: "Live visuals / Brand activation",
     cover: getAsset("05-hugoboss.webp"),
+    coverVideo: getAsset("boss-cover.mp4"),
     media: [],
      blocks: [
       {
