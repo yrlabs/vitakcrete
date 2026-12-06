@@ -142,7 +142,7 @@ const projectsData = [
     year: "2025",
     category: "Live visuals / Brand activation",
     cover: getAsset("05-hugoboss.webp"),
-    coverVideo: getAsset("boss-cover.mp4"),
+    coverVideo: getAsset("boss-beckham.mp4"),
     media: [],
      blocks: [
       {
@@ -153,10 +153,8 @@ const projectsData = [
       {
         type: "media",
         items: [
-          {
-            src: "boss-intro.mp4",
-            kind: "video",
-          },
+          { src: "boss-intro.mp4", kind: "video" },
+          { src: "boss-still.jpg", kind: "image", alt: "A large wrap-around projection in a dark venue with a bar in the foreground." },
         ],
       },
       {
@@ -167,10 +165,13 @@ const projectsData = [
        {
          type: "media",
          items: [
-           {
-             src: "boss-lines1.mp4",
-             kind: "video",
-           },
+           { src: "boss-lines1.mp4", kind: "video" }
+           ],
+       },
+       {
+         type: "media",
+         items: [
+           { src: "boss-still1.jpg", kind: "image" }
            ],
        },
        ],
