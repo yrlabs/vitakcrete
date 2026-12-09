@@ -202,6 +202,13 @@ const projectsData = [
         label: "Method",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Engineered scalable live visual playback and real-time cueing across arena and festival stages, adapting aspect ratios, LED wall/projection feeds, and show control workflows between tour stops.",
        }
+       {
+  type: "media",
+  items: [
+    { src: "aba-miami-texture1.mp4", kind: "video", aspect: "1 / 1" }, // rounded square
+    { src: "aba-miami-texture2.mp4", kind: "video", aspect: "4 / 5" }, // taller portrait
+  ],
+},
        ]
   },
   {
