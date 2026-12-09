@@ -84,6 +84,8 @@ function ProjectDetail() {
     const altText =
       (typeof item === "object" && item.alt) ||
       `${project.fullTitle} visual`;
+    const aspect = typeof item === "object" ? item.aspect : undefined;
+    const mediaStyle = aspect ? { aspectRatio: aspect } : undefined;
     const isExternalEmbed =
       typeof rawSrc === "string" && rawSrc.startsWith("http");
     const resolvedSrc = resolveMediaSrc(rawSrc);
@@ -91,6 +93,55 @@ function ProjectDetail() {
       (typeof item === "object" && item.kind === "video") ||
       (typeof resolvedSrc === "string" &&
         resolvedSrc.toLowerCase().endsWith(".mp4"));
+
+    if (isExternalEmbed) {
+      return (
+        <div key={key} className={`${styles.embedWrapper} ${extraClass}`}>
+          <iframe
+            src={resolvedSrc}
+            title={altText}
+            frameBorder="0"
+            allow="autoplay; fullscreen; picture-in-picture"
+            allowFullScreen
+          />
+        </div>
+      );
+    }
+
+    if (isVideoFile) {
+      return (
+        <video
+          key={key}
+          src={resolvedSrc}
+          className={`${styles.blockMedia} ${aspect ? styles.cropped : ""} ${extraClass}`}
+          style={mediaStyle}
+          autoPlay
+          loop
+          muted
+          playsInline
+        />
+      );
+    }
+
+    return (
+      <button
+        key={key}
+        type="button"
+        className={`${styles.imageButton} ${aspect ? styles.imageButtonCropped : ""} ${extraClass}`}
+        onClick={() => setLightboxImage({ src: resolvedSrc, alt: altText })}
+        aria-label={`Enlarge ${altText}`}
+      >
+        <img
+          src={resolvedSrc}
+          alt={altText}
+          className={`${styles.blockMedia} ${aspect ? styles.cropped : ""}`}
+          style={mediaStyle}
+          loading="lazy"
+          draggable="false"
+        />
+      </button>
+    );
+  };
 
     if (isExternalEmbed) {
       return (
