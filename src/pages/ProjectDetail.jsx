@@ -80,6 +80,8 @@ function ProjectDetail() {
   };
 
   const renderMediaItem = (item, key, extraClass = "") => {
+    if (!item) return null;
+
     const rawSrc = typeof item === "string" ? item : item.src;
     const altText =
       (typeof item === "object" && item.alt) ||
@@ -136,53 +138,6 @@ function ProjectDetail() {
           alt={altText}
           className={`${styles.blockMedia} ${aspect ? styles.cropped : ""}`}
           style={mediaStyle}
-          loading="lazy"
-          draggable="false"
-        />
-      </button>
-    );
-  };
-
-    if (isExternalEmbed) {
-      return (
-        <div key={key} className={`${styles.embedWrapper} ${extraClass}`}>
-          <iframe
-            src={resolvedSrc}
-            title={altText}
-            frameBorder="0"
-            allow="autoplay; fullscreen; picture-in-picture"
-            allowFullScreen
-          />
-        </div>
-      );
-    }
-
-    if (isVideoFile) {
-      return (
-        <video
-          key={key}
-          src={resolvedSrc}
-          className={`${styles.blockMedia} ${extraClass}`}
-          autoPlay
-          loop
-          muted
-          playsInline
-        />
-      );
-    }
-
-    return (
-      <button
-        key={key}
-        type="button"
-        className={`${styles.imageButton} ${extraClass}`}
-        onClick={() => setLightboxImage({ src: resolvedSrc, alt: altText })}
-        aria-label={`Enlarge ${altText}`}
-      >
-        <img
-          src={resolvedSrc}
-          alt={altText}
-          className={styles.blockMedia}
           loading="lazy"
           draggable="false"
         />
@@ -341,7 +296,7 @@ function ProjectDetail() {
               <div className={styles.textColumn}>
                 <h1 className={styles.title}>{project.fullTitle}</h1>
                 <div className={styles.description}>
-                  {project.description.map((paragraph, index) => (
+                  {(project.description || []).map((paragraph, index) => (
                     <p key={index}>{paragraph}</p>
                   ))}
                 </div>
@@ -350,43 +305,3 @@ function ProjectDetail() {
               {project.media && project.media.length > 0 && (
                 <div className={styles.mediaColumn}>
                   {project.media.map((item, index) =>
-                    renderMediaItem(item, `legacy-${index}`, styles.sideMedia)
-                  )}
-                </div>
-              )}
-            </div>
-          )}
-        </div>
-      </main>
-
-      {/* Click-to-enlarge Image Lightbox */}
-      {lightboxImage && (
-        <div
-          className={styles.lightboxOverlay}
-          onClick={() => setLightboxImage(null)}
-          role="dialog"
-          aria-modal="true"
-        >
-          <button
-            type="button"
-            className={styles.lightboxClose}
-            onClick={() => setLightboxImage(null)}
-            aria-label="Close preview"
-          >
-            ✕
-          </button>
-          <img
-            src={lightboxImage.src}
-            alt={lightboxImage.alt}
-            className={styles.lightboxImg}
-            onClick={(e) => e.stopPropagation()}
-          />
-        </div>
-      )}
-
-      <Footer />
-    </div>
-  );
-}
-
-export default ProjectDetail;
