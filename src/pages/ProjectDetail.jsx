@@ -305,3 +305,43 @@ function ProjectDetail() {
               {project.media && project.media.length > 0 && (
                 <div className={styles.mediaColumn}>
                   {project.media.map((item, index) =>
+                    renderMediaItem(item, `legacy-${index}`, styles.sideMedia)
+                  )}
+                </div>
+              )}
+            </div>
+          )}
+        </div>
+      </main>
+
+      {/* Click-to-enlarge Image Lightbox */}
+      {lightboxImage && (
+        <div
+          className={styles.lightboxOverlay}
+          onClick={() => setLightboxImage(null)}
+          role="dialog"
+          aria-modal="true"
+        >
+          <button
+            type="button"
+            className={styles.lightboxClose}
+            onClick={() => setLightboxImage(null)}
+            aria-label="Close preview"
+          >
+            ✕
+          </button>
+          <img
+            src={lightboxImage.src}
+            alt={lightboxImage.alt}
+            className={styles.lightboxImg}
+            onClick={(e) => e.stopPropagation()}
+          />
+        </div>
+      )}
+
+      <Footer />
+    </div>
+  );
+}
+
+export default ProjectDetail;
