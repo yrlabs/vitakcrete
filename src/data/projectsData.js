@@ -218,8 +218,8 @@ const projectsData = [
     fullTitle: "Spotify HQ Amsterdam Welcome Space",
     year: "2026",
     category: "Immersive experience",
-    cover: getAsset("07-spotifyhq.webp"),
-    coverVideo: getAsset("spotifyhq-cover.mp4"),
+    cover: getAsset("spotify-render1.mp4"),
+    coverVideo: getAsset("spotify-render2.mp4"),
     media: [],
     blocks: [
       {
