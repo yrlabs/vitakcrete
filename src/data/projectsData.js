@@ -141,7 +141,7 @@ const projectsData = [
         media: [ { src: "hyperdrive-image3.jpg", kind: "image", alt: "A crowd surrounded by lights and laser effects at an outdoor venue." },
                 { src:  "hyperdrive-image2.jpg", kind: "image", alt: "A large-scale scaffolding installed in a park" },
                 ],
-      }
+      },
       {
         type: "text",
         label: "Method",
