@@ -124,8 +124,27 @@ const projectsData = [
     blocks: [
       {
         type: "text",
-        label: "Method",
+        label: "BRIEF",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Designed a dual-projector Hologauze projection rig powered by Panasonic RQ35K units, routed through a Datapath FX4 and redundant 50m HDMI and CAT6 signal paths from a dedicated 12U back-of-house media server rack synchronized with lighting and audio desks.",
+      },
+      {
+        type: "media",
+        items: [
+          { src: "hyperdrive-video2.mp4", kind: "video" },
+          ]
+      },
+      {
+        type: "split",
+        label: "About Seoul Light Festival",
+        body: "hgg jhkhoiuolknlk lhlgjfufuytiukb kjhouoj;l;lm lihlihio",
+        media: { src: "hyperdrive-image3.jpg", kind: "image", alt: "A crowd surrounded by lights and laser effects at an outdoor venue." },
+      },
+      {
+        type: "media",
+        items: [
+          { src: "hyperdrive-video1.mp4", kind: "video" },
+          { src: "hyperdrive-image1.jpg", kind: "image" },
+          ],
       },
       {
         type: "text",
