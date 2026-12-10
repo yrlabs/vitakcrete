@@ -227,11 +227,27 @@ const projectsData = [
         label: "Brief",
         body: "Revamping spotify hq amsterdam dull to greatness. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
       },
+       {
+         type: "media",
+         items: [
+           { src: "spotify-pan.mp4", kind: "video" },
+           { src: "spotify-zoomout.mp4", kind: "video" }
+           ],
+       },
       {
-        type: "text",
+        type: "split",
         label: "Method",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Engineered scalable live visual playback and real-time cueing across arena and festival stages, adapting aspect ratios, LED wall/projection feeds, and show control workflows between tour stops.",
+        media: { src: "spotify-wiring-diagram.png", kind: "image", alt: "A diagram detailing wiring system for LED panels" },
       },
+      {
+        type: "media",
+        itema: [
+          { src: "spotify-greenblue.jpg", kind: "image", alt: "All-around led panel tunnel in green with blue circle in the centre of the ceiling"},
+          { src: "spotify-previz1.mp4", kind: "video"},
+          { src: "spotify-greenblue2.jpg", kind: "image", alt: "All-around led panel tunnel in blue with green circle in the centre of the ceiling"},
+            ],
+          },
   ]
   },
   {
