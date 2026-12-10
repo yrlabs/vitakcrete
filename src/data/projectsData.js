@@ -150,14 +150,14 @@ const projectsData = [
       {
         type: "media",
         items: [
-          { src: "hyperdrive-video1.mp4", kind: "video" },
+          { src: "hyperdrive-td.mp4", kind: "video" },
           { src: "hyperdrive-image1.jpg", kind: "image" },
           ],
       },
       {
         type: "media",
         items: [
-          { src: "hyperdrive-td.mp4", kind: "video", aspect: "854 / 480" },
+          { src: "hyperdrive-video1.mp4", kind: "video"},
           ],
       },
       ],
