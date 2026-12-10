@@ -256,7 +256,7 @@ function ProjectDetail() {
                         key={index}
                         className={`${styles.splitBlock} ${
                           block.reverse ? styles.splitBlockReverse : ""
-                        } ${isSideBySide ? styles.splitBlockWide : ""}`}
+                        } ${isSideBySide || block.wideMedia ? styles.splitBlockWide : ""}`}
                       >
                         <div className={styles.splitText}>
                           {block.label && (
