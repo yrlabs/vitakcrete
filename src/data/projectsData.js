@@ -627,7 +627,7 @@ const projectsData = [
       },
     ],
   },
-];
+],
 
 export { getAsset };
 export default projectsData;
