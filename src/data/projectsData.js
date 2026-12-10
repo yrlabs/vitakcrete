@@ -315,7 +315,7 @@ const projectsData = [
       {
         type: "media",
         items: [
-          { src: "nissan-diagram", type: "image", alt: "Media system diagram for lighting, PC server and projectors." },
+          { src: "nissan-diagram.jpg", type: "image", alt: "Media system diagram for lighting, PC server and projectors." },
           ],
       },
   ]
