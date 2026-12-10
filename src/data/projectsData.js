@@ -238,7 +238,7 @@ const projectsData = [
         type: "split",
         label: "Method",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Engineered scalable live visual playback and real-time cueing across arena and festival stages, adapting aspect ratios, LED wall/projection feeds, and show control workflows between tour stops.",
-        media: { src: "spotify-wiring-diagram.png", kind: "image", alt: "A diagram detailing wiring system for LED panels" },
+        media: { src: "spotify-wiring-diagram-full.png", kind: "image", alt: "A diagram detailing wiring system for LED panels" },
       },
       {
         type: "media",
