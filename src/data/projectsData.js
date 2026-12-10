@@ -289,14 +289,34 @@ const projectsData = [
     media: [],
     blocks: [
       {
+        type: "media",
+        items: [ 
+          { src: "https://www.youtube.com/embed/vOqAQeIGPaY?rel=0", alt: "Nissan e-POWER 100,000 sales milestone projection mapping film" },
+            ],
+      },
+      {
         type: "text",
         label: "Brief",
         body: "Revamping spotify hq amsterdam dull to greatness. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
       },
       {
+        type: "media",
+        items: [
+          { src: "nissan-1.jpg", type: "image", alt: "Inner workings of an automobile projected onto a car in a dark room." },
+          { src: "nissan-2.jpg", type: "image", alt: "Inner workings of an automobile projected onto a car in a dark room." },
+          { src: "nissan-4.jpg", type: "image", alt: "Inner workings of an automobile projected onto a car in a dark room." },
+          ],
+      },
+      {
         type: "text",
         label: "Method",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Engineered scalable live visual playback and real-time cueing across arena and festival stages, adapting aspect ratios, LED wall/projection feeds, and show control workflows between tour stops.",
+      },
+      {
+        type: "media",
+        items: [
+          { src: "nissan-diagram", type: "image", alt: "Media system diagram for lighting, PC server and projectors." },
+          ],
       },
   ]
   },
