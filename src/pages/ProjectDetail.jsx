@@ -293,3 +293,78 @@ function ProjectDetail() {
                         : count === 2
                         ? styles.mediaPair
                         : styles.mediaMulti;
+
+                    return (
+                      <section key={index} className={gridClass}>
+                        {block.items.map((item, i) =>
+                          renderMediaItem(item, `media-${index}-${i}`)
+                        )}
+                      </section>
+                    );
+                  }
+
+                  return null;
+                })}
+              </div>
+            </div>
+          ) : (
+            /* Fallback layout for projects that don't have blocks yet */
+            <div
+              className={
+                project.media && project.media.length > 0
+                  ? styles.splitLayout
+                  : styles.singleColumnLayout
+              }
+            >
+              <div className={styles.textColumn}>
+                <h1 className={styles.title}>{project.fullTitle}</h1>
+                <div className={styles.description}>
+                  {(project.description || []).map((paragraph, index) => (
+                    <p key={index}>{paragraph}</p>
+                  ))}
+                </div>
+              </div>
+
+              {project.media && project.media.length > 0 && (
+                <div className={styles.mediaColumn}>
+                  {project.media.map((item, index) =>
+                    renderMediaItem(item, `legacy-${index}`, styles.sideMedia)
+                  )}
+                </div>
+              )}
+            </div>
+          )}
+        </div>
+      </main>
+
+      {/* Click-to-enlarge Image Lightbox */}
+      {lightboxImage && (
+        <div
+          className={styles.lightboxOverlay}
+          onClick={() => setLightboxImage(null)}
+          role="dialog"
+          aria-modal="true"
+        >
+          <button
+            type="button"
+            className={styles.lightboxClose}
+            onClick={() => setLightboxImage(null)}
+            aria-label="Close preview"
+          >
+            ✕
+          </button>
+          <img
+            src={lightboxImage.src}
+            alt={lightboxImage.alt}
+            className={styles.lightboxImg}
+            onClick={(e) => e.stopPropagation()}
+          />
+        </div>
+      )}
+
+      <Footer />
+    </div>
+  );
+}
+
+export default ProjectDetail;
