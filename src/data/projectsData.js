@@ -242,7 +242,7 @@ const projectsData = [
       },
       {
         type: "media",
-        itema: [
+        items: [
           { src: "spotify-greenblue.jpg", kind: "image", alt: "All-around led panel tunnel in green with blue circle in the centre of the ceiling"},
           { src: "spotify-previz1.mp4", kind: "video"},
           { src: "spotify-greenblue2.jpg", kind: "image", alt: "All-around led panel tunnel in blue with green circle in the centre of the ceiling"},
