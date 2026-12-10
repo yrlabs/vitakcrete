@@ -383,16 +383,37 @@ const projectsData = [
     media: [],
     blocks: [
       {
-        type: "text",
+        type: "split",
+        wideMedia: true,
         label: "Brief",
-        body: "Revamping spotify hq amsterdam dull to greatness. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
+        body: "Ks national tour around UK, Reading, Leeds, etcetshlahfl",
+        media: { src: "ks-video-live1.mp4", kind: "video"},
+      },
+      {
+        type: "media",
+        items: [
+          { src: "ks-video-visuals2.mp4", kind: "video"},
+          { src: "ks-still-bw.jpg", kind: "image", alt: "Singer stands on stage during live performance." },
+          ],
       },
       {
         type: "text",
         label: "Method",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Engineered scalable live visual playback and real-time cueing across arena and festival stages, adapting aspect ratios, LED wall/projection feeds, and show control workflows between tour stops.",
       },
-  ]
+      {
+        type: "media",
+        items: [
+          { src: "ks-video-hometown.mp4", kind: "video" },
+          ],
+      },
+      {
+        type: "media",
+        items: [
+          { src: "ks-video-beforefloor.mp4", kind: "video" },
+          ],
+      },
+  ],
   },
  {
     id: "11",
