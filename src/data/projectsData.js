@@ -327,7 +327,7 @@ const projectsData = [
     fullTitle: "James World Tour",
     year: "2025, 2024",
     category: "Live visuals / Media systems",
-    cover: getAsset("james-2026-manchester2"),
+    cover: getAsset("james-2026-manchester2.jpg"),
     coverVideo: getAsset("james-mobilegod.mp4"),
     media: [],
     blocks: [
@@ -354,7 +354,7 @@ const projectsData = [
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Engineered scalable live visual playback and real-time cueing across arena and festival stages, adapting aspect ratios, LED wall/projection feeds, and show control workflows between tour stops.",
       },
       {
-        type: "split",
+        type: "media",
         items: [
           { src: "09-james.webp", kind: "image", alt: "Band plays on stage against a large screen showing visual effects superimposed on live audience memebers."},
           { src: "james-aicontrol.jpg", kind: "image", alt: "Digital interface detailing UI elements to control visual effects."},
