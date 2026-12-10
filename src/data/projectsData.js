@@ -158,7 +158,9 @@ const projectsData = [
         type: "media",
         items: [
           { src: "hyperdrive-td.mp4", kind: "video" },
-      ]
+          ],
+      },
+      ],
   },
   {
     id: "05",
@@ -627,7 +629,7 @@ const projectsData = [
       },
     ],
   },
-],
+];
 
 export { getAsset };
 export default projectsData;
