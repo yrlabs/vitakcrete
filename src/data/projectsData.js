@@ -423,6 +423,7 @@ const projectsData = [
     year: "2025",
     category: "Immersive experience / Public art",
     cover: getAsset("11-eeg.webp"),
+    coverVideo: getAsset("eeg-vertical1.mp4"),
     hero: getAsset("eeg-lily.mp4"),
     media: [],
     blocks: [
@@ -508,9 +509,9 @@ const projectsData = [
   },
   {
     id: "13",
-    slug: "sxsw",
-    hoverTitle: "SXSW X NOTCHVFX",
-    fullTitle: "Immersive art installation with Notch VFX for SXSW",
+    slug: "wind-sensor",
+    hoverTitle: "SXSW X NOTCH VFX",
+    fullTitle: "Generative art using wind sensor",
     year: "2025",
     category: "Public art / Immersive experience",
     cover: getAsset("13-sxsw.webp"),
@@ -521,11 +522,31 @@ const projectsData = [
         label: "Brief",
         body: "Wind sensor for publis to sexdnjnflnzglkzjgklnglm  blxklkmhm, patterns merge, fragment, and reform, creating a collective portrait of thought and feeling.",
       },
+     { type: "media",
+      items: [
+        { src : "sxsw-video.mp4", kind: "video" },
+        ],
+     },
       {
-        type: "text",
+        type: "split",
         label: "Method",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was streamed, filtered, and mapped to generative visual parameters inside the dome, translating live cognitive states into responsive spatial projections.",
+        media: { src: "sxsw-render.mp4", kind: "video" },
       },
+     {
+       type: "media",
+       items: [
+         { src: "sxsw-petal2.jpg", kind: "image", alt: "3d printing individual petals for a wind sensor."},
+         { src: "sxsw-petal3.jpg", kind: "image", alt: "3d printed petals arranged to form a flower."},
+         { src: "sxsw-petalfinish.jpg", kind: "image", alt: "3d printed flower installed in front of a screen showing an abstract landscape."},
+         ],
+     },
+     { type: "media",
+      items: [
+        { src: "sxsw-windtext2.mp4", kind: "video" },
+         { src: "sxsw-windtext.jpg", kind: "image", alt: "GPS coordinates, wind speed in mph and poetic description of the location relevant to background landscape."},
+        ],
+     },
     ],
   },
   {
