@@ -553,7 +553,7 @@ const projectsData = [
     id: "14",
     slug: "manchester-airport",
     hoverTitle: "MANCHESTER AIRPORT",
-    fullTitle: "Manchester Airport VIP Lounge",
+    fullTitle: "Manchester Airport Escape Lounge Flight in Light",
     year: "2026",
     category: "Public art",
     cover: getAsset("14-manchesterairport.webp"),
@@ -563,10 +563,32 @@ const projectsData = [
         label: "Brief",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
       },
+      { 
+        type: "media",
+        items: [
+          { src: "manchester-lounge2.mp4", kind: "video" },
+          ],
+      },
       {
         type: "text",
         label: "Method",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was streamed, filtered, and mapped to generative visual parameters inside the dome, translating live cognitive states into responsive spatial projections.",
+      },
+      { type: "media",
+       items: [
+         { src: "manchester-led1.webp", kind: "image", alt: "Curved LED wall in airport lounge." },
+         ],
+      },
+      { type: "media",
+       items: [
+         { src: "manchester-diagram.jpeg", kind: "image", alt: "Media system diagram for curved LED wall." },
+         { src: "manchester-lounge1.jpg", kind: "image", alt: "Curved LED wall in airport lounge." },
+         ],
+      },
+      { type: "media",
+       items: [
+         { src: "manchester-lounge1.mp4", kind: "video" },
+         ],
       },
     ],
   },
