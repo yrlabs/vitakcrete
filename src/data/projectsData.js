@@ -676,6 +676,11 @@ const projectsData = [
           { src: "jomalone-making2.mp4", kind: "video" },
         ],
       },
+      { type: "media",
+       items: [
+         { src: "jomalone-night.mp4", kind: "video"},
+         ],
+      },
     ],
   },
   {
