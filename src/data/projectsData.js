@@ -644,6 +644,7 @@ const projectsData = [
     year: "2025",
     category: "Brand activation",
     cover: getAsset("18-jomalone.webp"),
+    hero: getAsset("jomalone-day2.jpg"),
     media: [],
     blocks: [
       {
@@ -651,10 +652,20 @@ const projectsData = [
         label: "Brief",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
       },
+      { type: "media"
+        items: [
+      { src: "jomalone-day.jpg", type: "image", alt: "Passersby in front of Jo Malone London flagship store Christmas windows." },
+       ],
+      },
       {
-        type: "text",
-        label: "Method",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was streamed, filtered, and mapped to generative visual parameters inside the dome, translating live cognitive states into responsive spatial projections.",
+    type: "split",
+    mediaLayout: "row",
+    label: "Method",
+    body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was st",
+    media: [
+      { src: "jomalone-panels.jpg", type: "image", alt: "LED wiring detail behind panels." },
+      { src: "jomalone-making2.mp4", type: "video" },
+      ],
       },
     ],
   },
