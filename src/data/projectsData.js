@@ -423,17 +423,39 @@ const projectsData = [
     year: "2025",
     category: "Immersive experience / Public art",
     cover: getAsset("11-eeg.webp"),
+    hero: getAsset("eeg-lily.mp4"),
     media: [],
     blocks: [
       {
-        type: "text",
-        label: "Brief",
-        body: "Resonance is a live experiment where brain activity shapes the environment in real time. Five participants sit on stage, their brainwaves projected as shifting states of focus, calm, or distraction. The audience witnesses these invisible patterns merge, fragment, and reform, creating a collective portrait of thought and feeling.",
+    type: "split",
+    mediaLayout: "row",
+    label: "Brief",
+    body: "Resonance is a live experiment where brain activity shapes the environment in real time. Five participants sit on stage, their brainwaves projected as shifting states of focus, calm, or distraction. The audience witnesses these invisible patterns merge, fragment, and reform, creating a collective portrait of thought and feeling.",
+    media: [
+      { src: "eeg-vertical2.mp4", kind: "video" },
+      { src: "eeg-vertical1.mp4", kind: "video" },
+      ],
+      },
+      { type: "media",
+       items: [ 
+         { src: "eeg-forms.jpg", kind: "image", alt: "Abstract digital forms generated from brain wave signals." },
+         ],
       },
       {
         type: "text",
         label: "Method",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was streamed, filtered, and mapped to generative visual parameters inside the dome, translating live cognitive states into responsive spatial projections.",
+      },
+      { type: "media",
+       items: [
+       { src: "eeg-headset.mp4", kind: "video"},
+         { src: "eeg-td.mp4", kind: "video"},
+         ],
+      },
+      { type: "media",
+       items: [
+         { src: "eeg-dome.mp4", kind: "video" },
+         ],
       },
     ],
   },
