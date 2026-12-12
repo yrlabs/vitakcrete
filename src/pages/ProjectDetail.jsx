@@ -63,10 +63,6 @@ function ProjectDetail() {
 
   const categories = parseCategories(project.category);
 
-  const isCoverVideo =
-    typeof project.cover === "string" &&
-    project.cover.toLowerCase().endsWith(".mp4");
-
   const resolveMediaSrc = (src) => {
     if (!src) return "";
     if (
@@ -78,6 +74,12 @@ function ProjectDetail() {
     }
     return getAsset(src) || src;
   };
+
+  const heroMediaSrc = resolveMediaSrc(project.hero || project.cover);
+
+  const isCoverVideo =
+    typeof heroMediaSrc === "string" &&
+    heroMediaSrc.toLowerCase().endsWith(".mp4");
 
   const renderMediaItem = (item, key, extraClass = "") => {
     if (!item) return null;
@@ -179,7 +181,7 @@ function ProjectDetail() {
         >
           {isCoverVideo ? (
             <video
-              src={project.cover}
+              src={heroMediaSrc}
               className={styles.heroMedia}
               autoPlay
               loop
@@ -188,7 +190,7 @@ function ProjectDetail() {
             />
           ) : (
             <img
-              src={project.cover}
+              src={heroMediaSrc}
               alt={project.fullTitle}
               className={styles.heroMedia}
               draggable="false"
