@@ -671,9 +671,10 @@ const projectsData = [
           {
             src: "jomalone-panels.jpg",
             kind: "image",
+            aspect: "9 / 16",
             alt: "LED wiring detail behind panels.",
           },
-          { src: "jomalone-making2.mp4", kind: "video" },
+          { src: "jomalone-making2.mp4", kind: "video", aspect: "9 / 16" },
         ],
       },
       { type: "media",
