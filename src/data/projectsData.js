@@ -622,6 +622,7 @@ const projectsData = [
     year: "2024, 2025",
     category: "Immersive Environment / Theatre design",
     cover: getAsset("16-lapland.webp"),
+    coverVideo: getAsset("lapland-pineconebranches.mp4"),
     media: [],
     blocks: [
       {
@@ -630,9 +631,30 @@ const projectsData = [
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
       },
       {
-        type: "text",
+        type: "media",
+        items: [
+          { src: "lapland-pinecone.mp4", kind: "video" },
+          { src: "lapland-branchglow.mp4", kind: "video" },
+          { src: "lapland-pineconebranches.mp4", kind: "video" },
+          ],
+      },
+      { type: "media",
+       items: [
+         { src: "lapland-td.mp4", kind: "video" },
+         ],
+      },
+      {
+        type: "split",
         label: "Method",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was streamed, filtered, and mapped to generative visual parameters inside the dome, translating live cognitive states into responsive spatial projections.",
+        media: { src: "lapland-diagram.jpeg", kind: "image", alt: "Projection simulation with rigging detail." },
+      },
+      { type: "media",
+        items: [
+          { src: "lapland-door1.jpg", kind: "image", alt: "Projection simulation for arched door." },
+          { src: "lapland-door2.jpg", kind: "image", alt: "Projection simulation for arched door." },
+          { src: "lapland-door3.jpg", kind: "image", alt: "Projection simulation for arched door." },
+          ],
       },
     ],
   },
