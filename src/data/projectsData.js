@@ -811,12 +811,15 @@ const projectsData = [
         label: "Brief",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
       },
-       { type: "media",
+       {
+        type: "media",
+        layout: "stackLeft",
         items: [
-          { src: "printworks-wide2.jpg", kind: "image", alt: "Bright orange lights beeming from cloud shaped ceiling rigging and a lightning bolt lit on screen in a night club." },
-          { src: "printworks-vertical.jpg", kind: "image", alt: "Lightning bolt illuminated on screen inside a night club full of crowds." },
+          { src: "printworks-wide2.jpg", kind: "image", alt: "A crowd at a concert holds up phones toward a stage featuring a large screen with a lightning bolt graphic and orange laser lights."},
+          { src: "printworks-wide1.jpg", kind: "image", alt: "A crowd at a concert holds up phones toward a stage featuring a large screen with a lightning bolt graphic and blue lights." },
+          { src: "printworks-vertical.jpg", kind: "image", alt: "A dense concert crowd faces a tall LED screen flashing neon pink, blue, and white graphics in a dark, purple-lit venue, creating an energetic mood." },
           ],
-       },
+        },
       {
         type: "text",
         label: "Method",
