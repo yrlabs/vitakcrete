@@ -6,9 +6,9 @@ const Data = {
   AboutEmailSubject: "Subject of the Email",
   AboutHeading: "About Me",
   AboutTextParagraph1:
-    "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed doeiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enimad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    "I am a London-based creative technologist specialising in real-time visuals, interactive installations, and live media systems. Working across arena tours, architectural LED canvases, and brand activations, my practice bridges generative software, lighting, and physical space, giving cultural resonance to physical form..",
   AboutTextParagraph2:
-    " Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+    "Beyond the commercial realm, I teach as an Associate Lecturer in BA Theatre Design at Univesrity of the Arts London. Embracing the openness and collaborative nature of digital art, I work with visual artists and dancers to investigate the interplay between human motion and generative media.",
   AboutButtonText: "Say Hey!",
 };
 
