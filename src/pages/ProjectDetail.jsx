@@ -258,17 +258,17 @@ function ProjectDetail() {
             title={prevProject.hoverTitle}
           >
             <svg
-              width="24"
-              height="24"
+              width="30"
+              height="30"
               viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
-              strokeWidth="1.75"
+              strokeWidth="2.6"
               strokeLinecap="round"
               strokeLinejoin="round"
               aria-hidden="true"
             >
-              <polyline points="15 18 9 12 15 6" />
+              <path d="M15.5 5.5 L9.8 11.2 Q9 12 9.8 12.8 L15.5 18.5" />
             </svg>
           </Link>
         )}
@@ -282,17 +282,17 @@ function ProjectDetail() {
             title={nextProject.hoverTitle}
           >
             <svg
-              width="24"
-              height="24"
+              width="28"
+              height="28"
               viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
-              strokeWidth="1.75"
+              strokeWidth="2.6"
               strokeLinecap="round"
               strokeLinejoin="round"
               aria-hidden="true"
             >
-              <polyline points="9 18 15 12 9 6" />
+              <path d="M8.5 5.5 L14.2 11.2 Q15 12 14.2 12.8 L8.5 18.5" />
             </svg>
           </Link>
         )}
