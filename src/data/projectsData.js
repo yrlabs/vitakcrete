@@ -842,7 +842,7 @@ const projectsData = [
          items: [
            { src: "icespice-img1.jpg", kind: "image", alt: "Ice Spice stands inside a 360-degree LED installation." },
            { src: "icespice-img3.jpeg", kind: "image", alt: "A woman posing inside a 360-degree LED installation." },
-           { src: "icespice-img2.jpeg", kind: "image", alt: "Two women posing inside a 360-degree LED installation.", caption: "Images:" captionLink: {label: "That Grape Juice", url: "https://thatgrapejuice.net/2023/07/ice-spice-heats-london-town-spotify-afterparty/"}, },
+           { src: "icespice-img2.jpeg", kind: "image", alt: "Two women posing inside a 360-degree LED installation.", caption: "Images:", captionLink: {label: "That Grape Juice", url: "https://thatgrapejuice.net/2023/07/ice-spice-heats-london-town-spotify-afterparty/"}, },
            ],
         },
     ],
