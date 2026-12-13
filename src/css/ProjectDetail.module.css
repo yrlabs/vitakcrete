@@ -569,9 +569,21 @@
 .mediaCaption {
   font-family: var(--font-heading, var(--font-body));
   font-size: 0.75rem;
+  font-style: italic;
   font-weight: 400;
   line-height: 1.45;
   letter-spacing: 0.03em;
   color: rgba(255, 255, 255, 0.62);
   text-align: left;
+}
+
+.captionLink {
+  color: #E8C547;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: opacity 0.2s ease;
+}
+
+.captionLink:hover {
+  opacity: 0.8;
 }
