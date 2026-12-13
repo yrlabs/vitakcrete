@@ -660,10 +660,10 @@ const projectsData = [
   },
   {
     id: "17",
-    slug: "boiler-room-club-shy",
-    hoverTitle: "COACH X BOILER ROOM",
-    fullTitle: "COACH X BOILER ROOM X CLUBSHY",
-    year: "2026",
+    slug: "boiler-room",
+    hoverTitle: "BOILER ROOM",
+    fullTitle: "BOILER ROOM VJ",
+    year: "2023 2024 2025",
     category: "Live visuals / Media systems",
     cover: getAsset("17-boiler-clubshy.webp"),
     hero: getAsset("boiler-logo.jpg"),
@@ -683,7 +683,7 @@ const projectsData = [
       },
         { type: "media",
          items: [
-           { src: "boiler-visual.mp4", kind: "video" },
+           { src: "boiler-clubshyvisual.mp4", kind: "video" },
            { src: "boiler-nottingham.mp4", kind: "video" },
            ],
         },
@@ -694,7 +694,7 @@ const projectsData = [
       },
         { type: "media",
          items: [
-           { src: "boiler-td.jpg", kind: "image", alt: "Laptop screen showing visual control system." },
+           { src: "boiler-td.mp4", kind: "video" },
            ],
         },
     ],
