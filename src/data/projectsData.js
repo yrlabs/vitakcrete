@@ -25,7 +25,7 @@ const projectsData = [
       {
         type: "text",
         label: "Brief",
-        body: "Celebrating the launch of the long-awaited GTA VI, over 5000 fans gathered at Mana Wynwood to enjoy a festival packed full of immersive live visuals, lighting and effects, with artists such as Cardi B, Travis Scott and Tainy bringing the sounds of Vice City to life. ",
+        body: "Celebrating the launch of the long-awaited GTA VI, over 15,000 fans gathered at Mana Wynwood to soak up the sun-drenched energhy of Vice City in this 10-hour music festival. Featuring artists such as Cardi B and Travis Scott, the visual world spanned a main artist stage, a secondary DJ stage for changeovers, and a wrap-around architectural LED ticker. ",
       },
       {
         type: "media",
@@ -37,7 +37,7 @@ const projectsData = [
       {
         type: "text",
         label: "Method",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Designed a dual-projector Hologauze projection rig powered by Panasonic RQ35K units, routed through a Datapath FX4 and redundant 50m HDMI and CAT6 signal paths from a dedicated 12U back-of-house media server rack synchronized with lighting and audio desks.",
+        body: "Rather than creating a visual copy of Vice City, motifs like neon lights, waves and palm trees were used as motifs to translate the glamour and dynamism into a live, physical environment. Using TouchDesigner and Notch for beat-reactive masks and control over  975 lighting fixtures including 306 VDO Sceptron halos, kinetic lighting pods and a 4,074-pixel wrap-around LED ticker, each stage was designed to enhance the unique energy of the individual artist.",
       },
       {
         type: "media",
@@ -68,7 +68,7 @@ const projectsData = [
       {
         type: "text",
         label: "Brief",
-        body: "Trinity Buoy Wharf transformed into an immersive Stranger Things theme park, hosting 2,500 superfans who celebrated the final chapter of the iconic Netflix show. Holographic projections and physical sets brought scenes and characters to life.",
+        body: "Trinity Buoy Wharf transformed into an immersive theme park. Hosting 2,500 superfans who celebrated the final chapter of the iconic Netflix show, Stranger Things, holographic projections and physical sets brought scenes and characters to life.",
       },
       {
         type: "media",
@@ -80,7 +80,7 @@ const projectsData = [
       {
         type: "text",
         label: "Method",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Designed a dual-projector Hologauze projection rig powered by Panasonic RQ35K units, routed through a Datapath FX4 and redundant 50m HDMI and CAT6 signal paths from a dedicated 12U back-of-house media server rack synchronized with lighting and audio desks.",
+        body: "The installation paired a 7 × 4.5 m Hologauze mesh with double-stacked 4K rear projection and redundant master/slave playback using 50m HDMI and CAT6 signal path servers to maintain crisp visibility outdoors.",
       },
       {
         type: "media",
@@ -88,12 +88,12 @@ const projectsData = [
           {
             src: "strangerthings-diagram.jpg",
             kind: "image",
-            alt: "Media system architecture diagram for Stranger Things activation",
+            alt: "Media system architecture diagram for outdoor holographic visual activation",
           },
           {
             src: "strangerthings-wide.jpg",
             kind: "image",
-            alt: "Wide view of the Stranger Things holographic projection and crowd",
+            alt: "Crowds stand with phhones raised to film a holographic projection of a monster lit in birght red hues.",
           },
         ],
       },
@@ -116,8 +116,8 @@ const projectsData = [
     id: "04",
     slug: "hyperdrive",
     hoverTitle: "SEOUL LIGHT FESTIVAL",
-    fullTitle: "2024 Seoul Light Festival: Hyperdrive",
-    year: "2024",
+    fullTitle: "2023 Seoul Light Festival: Hyperdrive",
+    year: "2023",
     category: "Immersive experience / Public art",
     cover: getAsset("04-hyperdrive.webp"),
     media: [],
@@ -125,7 +125,7 @@ const projectsData = [
       {
         type: "text",
         label: "BRIEF",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Designed a dual-projector Hologauze projection rig powered by Panasonic RQ35K units, routed through a Datapath FX4 and redundant 50m HDMI and CAT6 signal paths from a dedicated 12U back-of-house media server rack synchronized with lighting and audio desks.",
+        body: "An international collaboration for the 2023 Seoul Light Festival. Designed to transform the city's nightscape, the temporary pavilion invited visitors into an architectural corridor of synchronized light and motion.",
       },
       {
         type: "media",
@@ -137,7 +137,7 @@ const projectsData = [
         type: "split",
         reverse: true,
         label: "About Seoul Light Festival",
-        body: "hgg jhkhoiuolknlk lhlgjfufuytiukb kjhouoj;l;lm lihlihio",
+        body: "Starting from 2019, Seoul Light Festival has introduced the public to the art of new media and light instllations across the city's iconic architectures and riverfronts.",
         media: [ { src: "hyperdrive-image3.jpg", kind: "image", alt: "A crowd surrounded by lights and laser effects at an outdoor venue." },
                 { src:  "hyperdrive-image2.jpg", kind: "image", alt: "A large-scale scaffolding installed in a park" },
                 ],
@@ -145,7 +145,7 @@ const projectsData = [
       {
         type: "text",
         label: "Method",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Designed a dual-projector Hologauze projection rig powered by Panasonic RQ35K units, routed through a Datapath FX4 and redundant 50m HDMI and CAT6 signal paths from a dedicated 12U back-of-house media server rack synchronized with lighting and audio desks.",
+        body: "The project spanned visual scenario design, spatial simulation, and server-side show control, balancing dense arrays of moving-head fixtures with multi-angle laser rigging. Technical development included architectural layout modeling and system validation to ensure the choreography held up across the full footprint of the 10 x 20m space.",
       },
       {
         type: "media",
@@ -164,8 +164,8 @@ const projectsData = [
   },
   {
     id: "05",
-    slug: "hugo-boss",
-    hoverTitle: "HUGO BOSS X DAVID BECKHAM",
+    slug: "boss-one",
+    hoverTitle: "BOSS ONE X LIGHTROOM LONDON",
     fullTitle: "Boss ONE Launch party at Lightroom London",
     year: "2025",
     category: "Live visuals / Brand activation",
@@ -182,13 +182,13 @@ const projectsData = [
         {
         type: "split",
         label: "Brief",
-        body: "hgg jhkhoiuolknlk lhlgjfufuytiukb kjhouoj;l;lm lihlihio",
+        body: "Taking place in Lightroom London, a 360-degree monochrome visual world translated the effortless flair of Boss into a visual narrative. Guests including Boss ONE ambassador David Beckham were invited to an immersive evening blending art, fashion, light and motion. ",
         media: { src: "boss-still.jpg", kind: "image", alt: "A large wrap-around projection in a dark venue with a bar in the foreground." },
       },
       {
         type: "text",
         label: "Method",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Engineered scalable live visual playback and real-time cueing across arena and festival stages, adapting aspect ratios, LED wall/projection feeds, and show control workflows between tour stops.",
+        body: "Custom spatial projections were authored at 8K per wall to turn Lightroom's vast architectural canvas into a shifting, optical-illusion environment. Visual sequences were paced across three distinct chapters, moving from restrained, minimal brand imagery into reactive, music-driven perspective shifts for the live DJ performances.",
       },
        {
          type: "media",
@@ -214,7 +214,7 @@ const projectsData = [
       {
         type: "text",
         label: "Brief",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
+        body: "Live show visuals and lighting design for the Art Basel Awards, held at Frank Gehry's New World Center on the eve of Art Basel Miami. Honoring twelve awardees, the evening unfolded across four chapters—arrival, ceremony, performance, and afterparty—guided by a visual arc inspired by a rising sun.",
       },
        {
         type: "media",
@@ -228,7 +228,7 @@ const projectsData = [
        {
         type: "text",
         label: "Method",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Engineered scalable live visual playback and real-time cueing across arena and festival stages, adapting aspect ratios, LED wall/projection feeds, and show control workflows between tour stops.",
+        body: "Lighting cues and projection mapping were pre-visualized in Depence and executed via grandMA and Millumin across three 1920 × 1080px projection sails in the Performan Hall. Live visual maps of each honouree created with Notch VFX were harmonised with the natural acoustics of the space, forming a seamless audio-visual experience transitioning from cool silver to warm orange as the names were announced. ",
        },
        {
   type: "media",
@@ -253,7 +253,7 @@ const projectsData = [
       {
         type: "text",
         label: "Brief",
-        body: "Revamping spotify hq amsterdam dull to greatness. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
+        body: "A permanent architectural LED installation for the entrance lobby of Spotify's Amsterdam headquarters, designed to act as a calm, psychological transition between the street and the workspace.",
       },
        {
          type: "media",
@@ -265,7 +265,7 @@ const projectsData = [
       {
         type: "split",
         label: "Method",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Engineered scalable live visual playback and real-time cueing across arena and festival stages, adapting aspect ratios, LED wall/projection feeds, and show control workflows between tour stops.",
+        body: "Custom generative software built in TouchDesigner drives colour-gradient narratives tailored to morning, day, evening, and night, paired with MadMapper to receive lighting control protocol to animate LEDs across the ceiling and dual walls behind a soft diffuser. The system runs autonomously on dual redundant Mac Minis with automated daily power schedules and a simplified GUI allowing staff to switch modes or trigger emergency overrides.",
         media: { src: "spotify-wiring-diagram-full.png", kind: "image", alt: "A diagram detailing wiring system for LED panels" },
       },
       {
@@ -297,7 +297,7 @@ const projectsData = [
       {
         type: "text",
         label: "Brief",
-        body: "Revamping spotify hq amsterdam dull to greatness. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
+        body: "A celebratory projection-mapping showcase marking Nissan's 100,000-unit e-POWER milestone across Europe. Designed to visualize the brand's electrified drivetrain, the installation turned the Qashqai and X-Trail vehicles themselves into dynamic, illuminated sculptures.",
       },
       {
         type: "media",
@@ -310,7 +310,7 @@ const projectsData = [
       {
         type: "text",
         label: "Method",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Engineered scalable live visual playback and real-time cueing across arena and festival stages, adapting aspect ratios, LED wall/projection feeds, and show control workflows between tour stops.",
+        body: "Abstract, particle-based projection visuals were precisely mapped onto the bodywork of both vehicles to express the flow of electric charge and kinetic energy. The system synchronised high-brightness projection with the contours of the cars, creating a tactile interplay between physical automotive form and generative light.",
       },
       {
         type: "media",
