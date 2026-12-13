@@ -25,7 +25,7 @@ const App = () => {
 
   return (
     <div className="App">
-      <Router basename="/vitakcrete">
+      <Router>
         <Suspense fallback={<Loader />}>
           <Routes>
             <Route path="/" element={<Home />} />
