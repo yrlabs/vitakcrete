@@ -827,7 +827,7 @@ const projectsData = [
       },
        { type: "media",
         items: [
-          { src: "printworks-insta.mp4", kind: "video" },
+          { src: "printworks-insta.mp4", kind: "video", aspect: "9/16"},
           ],
        },
     ],
