@@ -622,7 +622,7 @@ const projectsData = [
     year: "2024, 2025",
     category: "Immersive Environment / Theatre design",
     cover: getAsset("16-lapland.webp"),
-    coverVideo: getAsset("lapland-pineconebranches.mp4"),
+    coverVideo: getAsset("lapland-pinecone-branches.mp4"),
     media: [],
     blocks: [
       {
@@ -635,7 +635,7 @@ const projectsData = [
         items: [
           { src: "lapland-pinecone.mp4", kind: "video" },
           { src: "lapland-branchglow.mp4", kind: "video" },
-          { src: "lapland-pineconebranches.mp4", kind: "video" },
+          { src: "lapland-pinecone-branches.mp4", kind: "video" },
           ],
       },
       { type: "media",
@@ -736,18 +736,37 @@ const projectsData = [
     year: "2023",
     category: "Live visuals / Media systems",
     cover: getAsset("19-boiler-burgess.webp"),
+    hero: getAsset("boiler-logo.jpg"),
     media: [],
       blocks: [
-      {
+        { type: "media",
+        items: [
+          { src: "boiler-burgess-lineup.jpg", kind: "image", alt: "Lineup poster for Boiler Room featuring DJ EZ and Jyoty."},
+          { src: "boiler-nottingham-lineup.jpg", kind: "image", alt: "Lineup poster for Boiler Room collaboration with Coach featuring Clubshy."},
+          { src: "boiler-clubshy-lineup.jpg", kind: "image", alt: "Lineup poster for Boiler Room featuring Overmono and Giggs."},
+          ],
+      },
+        {
         type: "text",
         label: "Brief",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
       },
+        { type: "media",
+         items: [
+           { src: "boiler-visual.mp4", kind: "video" },
+           { src: "boiler-nottingham.mp4", kind: "video" },
+           ],
+        },
       {
         type: "text",
         label: "Method",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was streamed, filtered, and mapped to generative visual parameters inside the dome, translating live cognitive states into responsive spatial projections.",
       },
+        { type: "media",
+         items: [
+           { src: "boiler-td.jpg", kind: "image", alt: "Laptop screen showing visual control system." },
+           ],
+        },
     ],
   },
   {
