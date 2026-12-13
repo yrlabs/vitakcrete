@@ -288,6 +288,20 @@ function ProjectDetail() {
                   }
 
                   if (block.type === "media" && Array.isArray(block.items)) {
+                    if (block.layout === "stackLeft" && block.items.length >= 3) {
+                      return (
+                        <section key={index} className={styles.mediaStackLeft}>
+                          <div className={styles.mediaStackCol}>
+                            {renderMediaItem(block.items[0], `media-${index}-0`)}
+                            {renderMediaItem(block.items[1], `media-${index}-1`)}
+                          </div>
+                          <div className={styles.mediaTallCol}>
+                            {renderMediaItem(block.items[2], `media-${index}-2`)}
+                          </div>
+                        </section>
+                      );
+                    }
+
                     const count = block.items.length;
                     const gridClass =
                       count === 1
