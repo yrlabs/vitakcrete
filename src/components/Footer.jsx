@@ -10,12 +10,12 @@ function Footer() {
         <p style={{ marginTop: "5px", fontSize: "12px" }}>
           Designed and developed by{" "}
           <a
-            href="https://www.instagram.com/vitakcrete/"
+            href="https://www.instagram.com/kimherin.co/"
             target="_blank"
             rel="noopener noreferrer"
             style={{ textDecoration: "none", color: "#7DD3FC" }}
           >
-            Youngjun Chang
+            Herin Kim
           </a>
         </p>
       </div>
