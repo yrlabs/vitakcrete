@@ -626,9 +626,9 @@ const projectsData = [
       { 
         type: "media",
         items: [
-          { src: "harrods-making2.jpg", kind: "image", alt: "LED parts in a box." },
-          { src: "harrods-making1.jpg", kind: "image", alt: "LED parts arranged in a sprial shape." },
-           { src: "harrods-spiral.mp4", kind: "video" },
+          { src: "harrods-making3.jpg", kind: "image", alt: "LED parts in a box.", aspect: "9/16"},
+          { src: "harrods-making1.mp4", kind: "video", alt: "LED parts arranged in a sprial shape.", aspect: "9/16" },
+           { src: "harrods-spiral.mp4", kind: "video", aspect: "9/16" },
            ],
       },
       {
@@ -798,10 +798,12 @@ const projectsData = [
     id: "21",
     slug: "printworks",
     hoverTitle: "PRINTWORKS X TRICK",
-    fullTitle: "Trick label presenting at Printworks",
+    fullTitle: "VJ at Printworks featuring Patrick Topping from Trick Label",
     year: "2023",
     category: "Live visuals / Media systems",
     cover: getAsset("21-printworks.webp"),
+    coverVideo: getAsset("printworks-video2.mp4"),
+    hero: getAsset("printworks-wide1.jpg"),
     media: [],
      blocks: [
       {
@@ -809,11 +811,22 @@ const projectsData = [
         label: "Brief",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
       },
+       { type: "media",
+        items: [
+          { src: "printworks-wide2.jpg", kind: "image", alt: "Bright orange lights beeming from cloud shaped ceiling rigging and a lightning bolt lit on screen in a night club." },
+          { src: "printworks-vertical.jpg", kind: "image", alt: "Lightning bolt illuminated on screen inside a night club full of crowds." },
+          ],
+       },
       {
         type: "text",
         label: "Method",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was streamed, filtered, and mapped to generative visual parameters inside the dome, translating live cognitive states into responsive spatial projections.",
       },
+       { type: "media",
+        items: [
+          { src: "printworks-insta.mp4", kind: "video" },
+          ],
+       },
     ],
   },
 ];
