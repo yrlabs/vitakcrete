@@ -12,6 +12,15 @@ const ProjectDetail = lazy(() => import("./pages/ProjectDetail"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 
 const App = () => {
+  const HIDE_SITE = true;
+
+  if (HIDE_SITE) {
+    return (
+      <div style={{ display: "flex", justifyContent: "center", alignItems: "center", height: "100vh", fontFamily: "sans-serif", color: "#666" }}>
+        <p>Site currently unavailable.</p>
+      </div>
+    );
+  }
   useEffect(() => {
     const handleContextMenu = (event) => {
       event.preventDefault();
