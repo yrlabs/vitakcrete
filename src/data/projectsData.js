@@ -785,7 +785,7 @@ const projectsData = [
       {
         type: "media",
         items: [ 
-          { src: "https://youtu.be/ZMKd1qv90C0?si=sGdGBUk9Jr1DBW3z", alt: "Charlotte Tilbury and Disney100 collaboration at Selfridges: promotion film." },
+          { src: "https://www.youtube.com/embed/ZMKd1qv90C0?rel=0", alt: "Charlotte Tilbury and Disney100 collaboration at Selfridges: promotion film." },
             ],
         },
       {
