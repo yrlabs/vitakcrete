@@ -626,7 +626,7 @@ const projectsData = [
       { 
         type: "media",
         items: [
-          { src: "harrods-making3.jpg", kind: "image", alt: "LED parts in a box.", aspect: "9/16"},
+          { src: "harrods-making3.jpeg", kind: "image", alt: "LED parts in a box.", aspect: "9/16"},
           { src: "harrods-making1.mp4", kind: "video", alt: "LED parts arranged in a sprial shape.", aspect: "9/16" },
            { src: "harrods-spiral.mp4", kind: "video", aspect: "9/16" },
            ],
