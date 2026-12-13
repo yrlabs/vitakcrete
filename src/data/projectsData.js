@@ -291,7 +291,7 @@ const projectsData = [
       {
         type: "media",
         items: [ 
-          { src: "https://www.youtube.com/embed/vOqAQeIGPaY?rel=0", alt: "Nissan e-POWER 100,000 sales milestone projection mapping making film." },
+          { src: "https://www.youtube.com/embed/iYU1eD-AXMA?rel=0", alt: "Nissan e-POWER 100K behind-the-scenes film showing projection mapping onto the Qashqai and X-Trail."},
             ],
       },
       {
@@ -316,6 +316,7 @@ const projectsData = [
         type: "media",
         items: [
           { src: "nissan-diagram.jpg", type: "image", alt: "Media system diagram for lighting, PC server and projectors." },
+          { src: "https://www.youtube.com/embed/vOqAQeIGPaY?rel=0", alt: "Nissan e-POWER 100,000 sales milestone projection mapping making film." },
           ],
       },
   ]
