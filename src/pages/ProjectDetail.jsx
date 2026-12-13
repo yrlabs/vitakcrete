@@ -24,7 +24,16 @@ const getCategoryCount = (targetCat) => {
 
 function ProjectDetail() {
   const { slug } = useParams();
-  const project = projectsData.find((item) => item.slug === slug);
+  const currentIndex = projectsData.findIndex((item) => item.slug === slug);
+const project = currentIndex !== -1 ? projectsData[currentIndex] : null;
+const prevProject =
+  currentIndex !== -1
+    ? projectsData[(currentIndex - 1 + projectsData.length) % projectsData.length]
+    : null;
+const nextProject =
+  currentIndex !== -1
+    ? projectsData[(currentIndex + 1) % projectsData.length]
+    : null;
   const sheetRef = useRef(null);
   const [lightboxImage, setLightboxImage] = useState(null);
 
@@ -236,6 +245,33 @@ function ProjectDetail() {
         </motion.div>
         <div className={styles.topGradient} />
         <div className={styles.scrollCue}>Scroll to explore ↓</div>
+        <div className={styles.topGradient} />
+        <div className={styles.scrollCue}>Scroll to explore ↓</div>
+
+        {prevProject && (
+          <Link
+            to={`../${prevProject.slug}`}
+            relative="path"
+            className={`${styles.heroNavArrow} ${styles.heroNavPrev}`}
+            aria-label={`Previous project: ${prevProject.hoverTitle}`}
+            title={prevProject.hoverTitle}
+          >
+            ←
+          </Link>
+        )}
+
+        {nextProject && (
+          <Link
+            to={`../${nextProject.slug}`}
+            relative="path"
+            className={`${styles.heroNavArrow} ${styles.heroNavNext}`}
+            aria-label={`Next project: ${nextProject.hoverTitle}`}
+            title={nextProject.hoverTitle}
+          >
+            →
+          </Link>
+        )}
+      </section>
       </section>
 
       {/* 2. Frosted editorial sheet that slides up over the pinned hero */}
