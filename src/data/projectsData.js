@@ -596,7 +596,7 @@ const projectsData = [
     id: "15",
     slug: "harrods-windows",
     hoverTitle: "HARRODS CHRISTMAS WINDOWS",
-    fullTitle: "Harrods Christmas Displays 2023",
+    fullTitle: "Harrods Christmas Windows 2023",
     year: "2023",
     category: "Public art / Brand activation",
     cover: getAsset("15-harrods.webp"),
@@ -607,10 +607,35 @@ const projectsData = [
         label: "Brief",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
       },
+      { type: "media"
+        items: [
+      { src: "harrods-pamella.mp4", kind: "video" },
+        ],
+      },
+      { type: "media",
+       items: [
+         { src: "harrods-window3.jpg", kind: "image", alt: "Harrods window display featuring gift boxes lit with LED." },
+         ],
+      },
       {
-        type: "text",
+        type: "split",
         label: "Method",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was streamed, filtered, and mapped to generative visual parameters inside the dome, translating live cognitive states into responsive spatial projections.",
+        media: { src: "harrods-tree.mp4", kind: "video" },
+      },
+      { 
+        type: "media",
+        items: [
+          { src: "harrods-making2.jpg", kind: "image", alt: "LED parts in a box." },
+          { src: "harrods-making1.jpg", kind: "image", alt: "LED parts arranged in a sprial shape." },
+           { src: "harrods-spiral.mp4", kind: "video" },
+           ],
+      },
+      {
+        type: "media",
+        items: [
+          { src: "harrods-tree1.jpg", kind: "image", alt: "Valentino tree lit up in pink." },
+          ],
       },
     ],
   },
@@ -663,7 +688,7 @@ const projectsData = [
     slug: "boiler-room",
     hoverTitle: "BOILER ROOM",
     fullTitle: "BOILER ROOM VJ",
-    year: "2023 2024 2025",
+    year: "2023 / 2024 / 2025",
     category: "Live visuals / Media systems",
     cover: getAsset("17-boiler-clubshy.webp"),
     hero: getAsset("boiler-logo.jpg"),
