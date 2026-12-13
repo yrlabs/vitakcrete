@@ -257,7 +257,19 @@ function ProjectDetail() {
             aria-label={`Previous project: ${prevProject.hoverTitle}`}
             title={prevProject.hoverTitle}
           >
-            ←
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.75"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
           </Link>
         )}
 
@@ -269,7 +281,19 @@ function ProjectDetail() {
             aria-label={`Next project: ${nextProject.hoverTitle}`}
             title={nextProject.hoverTitle}
           >
-            →
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.75"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
           </Link>
         )}
       </section>
