@@ -780,6 +780,7 @@ const projectsData = [
     year: "2023",
     category: "Brand activation / Immersive experience",
     cover: getAsset("20-icespice.webp"),
+    hero: getAsset("icespice-img2.jpg"),
     media: [],
       blocks: [
       {
@@ -787,11 +788,23 @@ const projectsData = [
         label: "Brief",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
       },
+        { type: "media",
+         items: [
+           { src: "icespice-logo-visual.jpeg", kind: "image", alt: "Variations of logo layout for an immersive LED installation."},
+           ],
+        },
       {
         type: "text",
         label: "Method",
         body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was streamed, filtered, and mapped to generative visual parameters inside the dome, translating live cognitive states into responsive spatial projections.",
       },
+        { type: "media",
+         items: [
+           { src: "icespice-img1.jpg", kind: "image", alt: "Ice Spice stands inside a 360-degree LED installation." },
+           { src: "icespice-img3.jpg", kind: "image", alt: "Two women posing inside a 360-degree LED installation." },
+           { src: "icespice-img4.jpg", kind: "image", alt: "A crowd gathered inside a 360-degree LED installation." },
+           ],
+        },
     ],
   },
   {
