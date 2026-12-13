@@ -95,6 +95,7 @@ function ProjectDetail() {
       `${project.fullTitle} visual`;
     const aspect = typeof item === "object" ? item.aspect : undefined;
     const caption = typeof item === "object" ? item.caption : undefined;
+    const captionLink = typeof item === "object" ? item.captionLink : undefined;
     const mediaStyle = aspect ? { aspectRatio: aspect } : undefined;
     const isExternalEmbed =
       typeof rawSrc === "string" && rawSrc.startsWith("http");
@@ -108,7 +109,11 @@ function ProjectDetail() {
 
     if (isExternalEmbed) {
       mediaElement = (
-        <div className={`${styles.embedWrapper} ${!caption ? extraClass : ""}`}>
+        <div
+          className={`${styles.embedWrapper} ${
+            !caption && !captionLink ? extraClass : ""
+          }`}
+        >
           <iframe
             src={resolvedSrc}
             title={altText}
@@ -122,7 +127,9 @@ function ProjectDetail() {
       mediaElement = (
         <video
           src={resolvedSrc}
-          className={`${styles.blockMedia} ${aspect ? styles.cropped : ""} ${!caption ? extraClass : ""}`}
+          className={`${styles.blockMedia} ${aspect ? styles.cropped : ""} ${
+            !caption && !captionLink ? extraClass : ""
+          }`}
           style={mediaStyle}
           autoPlay
           loop
@@ -134,7 +141,9 @@ function ProjectDetail() {
       mediaElement = (
         <button
           type="button"
-          className={`${styles.imageButton} ${aspect ? styles.imageButtonCropped : ""} ${!caption ? extraClass : ""}`}
+          className={`${styles.imageButton} ${
+            aspect ? styles.imageButtonCropped : ""
+          } ${!caption && !captionLink ? extraClass : ""}`}
           onClick={() => setLightboxImage({ src: resolvedSrc, alt: altText })}
           aria-label={`Enlarge ${altText}`}
         >
@@ -150,11 +159,24 @@ function ProjectDetail() {
       );
     }
 
-    if (caption) {
+    if (caption || captionLink) {
       return (
         <figure key={key} className={`${styles.mediaFigure} ${extraClass}`}>
           {mediaElement}
-          <figcaption className={styles.mediaCaption}>{caption}</figcaption>
+          <figcaption className={styles.mediaCaption}>
+            {caption}
+            {caption && captionLink ? " " : ""}
+            {captionLink && (
+              <a
+                href={captionLink.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={styles.captionLink}
+              >
+                {captionLink.label}
+              </a>
+            )}
+          </figcaption>
         </figure>
       );
     }
@@ -273,7 +295,11 @@ function ProjectDetail() {
                         key={index}
                         className={`${styles.splitBlock} ${
                           block.reverse ? styles.splitBlockReverse : ""
-                        } ${isSideBySide || block.wideMedia ? styles.splitBlockWide : ""}`}
+                        } ${
+                          isSideBySide || block.wideMedia
+                            ? styles.splitBlockWide
+                            : ""
+                        }`}
                       >
                         <div className={styles.splitText}>
                           {block.label && (
@@ -303,7 +329,10 @@ function ProjectDetail() {
                   }
 
                   if (block.type === "media" && Array.isArray(block.items)) {
-                    if (block.layout === "stackLeft" && block.items.length >= 3) {
+                    if (
+                      block.layout === "stackLeft" &&
+                      block.items.length >= 3
+                    ) {
                       return (
                         <section key={index} className={styles.mediaStackLeft}>
                           <div className={styles.mediaStackCol}>
