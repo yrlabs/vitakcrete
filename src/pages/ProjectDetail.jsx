@@ -28,11 +28,12 @@ function ProjectDetail() {
   const sheetRef = useRef(null);
   const [lightboxImage, setLightboxImage] = useState(null);
 
-  // Close lightbox with Escape key
+  // Always start at the top of the hero when opening a project
   useEffect(() => {
     window.scrollTo({ top: 0, left: 0, behavior: "instant" });
   }, [slug]);
-  
+
+  // Close lightbox with Escape key
   useEffect(() => {
     const handleKeyDown = (e) => {
       if (e.key === "Escape") setLightboxImage(null);
@@ -93,6 +94,7 @@ function ProjectDetail() {
       (typeof item === "object" && item.alt) ||
       `${project.fullTitle} visual`;
     const aspect = typeof item === "object" ? item.aspect : undefined;
+    const caption = typeof item === "object" ? item.caption : undefined;
     const mediaStyle = aspect ? { aspectRatio: aspect } : undefined;
     const isExternalEmbed =
       typeof rawSrc === "string" && rawSrc.startsWith("http");
@@ -102,9 +104,11 @@ function ProjectDetail() {
       (typeof resolvedSrc === "string" &&
         resolvedSrc.toLowerCase().endsWith(".mp4"));
 
+    let mediaElement;
+
     if (isExternalEmbed) {
-      return (
-        <div key={key} className={`${styles.embedWrapper} ${extraClass}`}>
+      mediaElement = (
+        <div className={`${styles.embedWrapper} ${!caption ? extraClass : ""}`}>
           <iframe
             src={resolvedSrc}
             title={altText}
@@ -114,14 +118,11 @@ function ProjectDetail() {
           />
         </div>
       );
-    }
-
-    if (isVideoFile) {
-      return (
+    } else if (isVideoFile) {
+      mediaElement = (
         <video
-          key={key}
           src={resolvedSrc}
-          className={`${styles.blockMedia} ${aspect ? styles.cropped : ""} ${extraClass}`}
+          className={`${styles.blockMedia} ${aspect ? styles.cropped : ""} ${!caption ? extraClass : ""}`}
           style={mediaStyle}
           autoPlay
           loop
@@ -129,26 +130,36 @@ function ProjectDetail() {
           playsInline
         />
       );
+    } else {
+      mediaElement = (
+        <button
+          type="button"
+          className={`${styles.imageButton} ${aspect ? styles.imageButtonCropped : ""} ${!caption ? extraClass : ""}`}
+          onClick={() => setLightboxImage({ src: resolvedSrc, alt: altText })}
+          aria-label={`Enlarge ${altText}`}
+        >
+          <img
+            src={resolvedSrc}
+            alt={altText}
+            className={`${styles.blockMedia} ${aspect ? styles.cropped : ""}`}
+            style={mediaStyle}
+            loading="lazy"
+            draggable="false"
+          />
+        </button>
+      );
     }
 
-    return (
-      <button
-        key={key}
-        type="button"
-        className={`${styles.imageButton} ${aspect ? styles.imageButtonCropped : ""} ${extraClass}`}
-        onClick={() => setLightboxImage({ src: resolvedSrc, alt: altText })}
-        aria-label={`Enlarge ${altText}`}
-      >
-        <img
-          src={resolvedSrc}
-          alt={altText}
-          className={`${styles.blockMedia} ${aspect ? styles.cropped : ""}`}
-          style={mediaStyle}
-          loading="lazy"
-          draggable="false"
-        />
-      </button>
-    );
+    if (caption) {
+      return (
+        <figure key={key} className={`${styles.mediaFigure} ${extraClass}`}>
+          {mediaElement}
+          <figcaption className={styles.mediaCaption}>{caption}</figcaption>
+        </figure>
+      );
+    }
+
+    return React.cloneElement(mediaElement, { key });
   };
 
   const renderCategoryStack = () => {
