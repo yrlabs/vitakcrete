@@ -166,7 +166,7 @@ const projectsData = [
     id: "05",
     slug: "boss-one",
     hoverTitle: "BOSS ONE X LIGHTROOM LONDON",
-    fullTitle: "Boss ONE Launch party at Lightroom London",
+    fullTitle: "Boss ONE Launch Party at Lightroom London",
     year: "2025",
     category: "Live visuals / Brand activation",
     cover: getAsset("05-hugoboss.webp"),
@@ -214,7 +214,7 @@ const projectsData = [
       {
         type: "text",
         label: "Brief",
-        body: "Live show visuals and lighting design for the Art Basel Awards, held at Frank Gehry's New World Center on the eve of Art Basel Miami. Honoring twelve awardees, the evening unfolded across four chapters—arrival, ceremony, performance, and afterparty—guided by a visual arc inspired by a rising sun.",
+        body: "Live show visuals and lighting design for the Art Basel Awards, held at Frank Gehry's New World Center on the eve of Art Basel Miami. Honoring twelve awardees, the evening unfolded across four chapters—arrival, ceremony, performance, and afterparty—guided by a visual arc inspired by the rising sun.",
       },
        {
         type: "media",
@@ -326,7 +326,7 @@ const projectsData = [
     slug: "james",
     hoverTitle: "JAMES WORLD TOUR",
     fullTitle: "James World Tour",
-    year: "2025, 2024",
+    year: "2024 / 2025",
     category: "Live visuals / Media systems",
     cover: getAsset("james-2026-manchester2.jpg"),
     coverVideo: getAsset("james-mobilegod.mp4"),
@@ -335,7 +335,7 @@ const projectsData = [
       {
         type: "text",
         label: "Brief",
-        body: "Using cutting-edge technologies reflecting James's every-evolving music, bringing AI-powered generative visuals, lighting and laser works to global audiences. Optimised for venues of all scale across the world.",
+        body: "Live touring visuals for British rock band James across ten arena shows, two warm-up dates, and major festival stages including Glastonbury and Rock in Rio, reaching over half a million fans. Embracing AI and cutting-edge lighting technologies for a powerful, graphics-focused storytelling, the tours highlighted James' ever-evolving music.",
       },
       {
         type: "media",
@@ -352,7 +352,7 @@ const projectsData = [
       {
         type: "text",
         label: "Method",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Engineered scalable live visual playback and real-time cueing across arena and festival stages, adapting aspect ratios, LED wall/projection feeds, and show control workflows between tour stops.",
+        body: "Twenty bespoke cyclical visual pieces were developed to mirror the lyrics and mood of the setlist, complemented by TouchDesigner real-time camera treatments—such as gradually morphing the band and crowd into robotic forms during Mobile Gods. The rig also introduced lasers to a James production for the first time, using translucent scrim panels that remained invisible until caught by a beam.",
       },
       {
         type: "media",
@@ -387,7 +387,7 @@ const projectsData = [
         type: "split",
         wideMedia: true,
         label: "Brief",
-        body: "Ks national tour around UK, Reading, Leeds, etcetshlahfl",
+        body: "A live visual system created for indie rock band The K's touring performances, bringing high-impact, reactive graphics uniquely designed to complement lyrics for each set.",
         media: { src: "ks-video-live1.mp4", kind: "video"},
       },
       {
@@ -400,7 +400,7 @@ const projectsData = [
       {
         type: "text",
         label: "Method",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Engineered scalable live visual playback and real-time cueing across arena and festival stages, adapting aspect ratios, LED wall/projection feeds, and show control workflows between tour stops.",
+        body: "TouchDesigner was used to engineer scalable live visual playback and real-time cueing across arena and festival stages, adapting aspect ratios, LED wall/projection feeds, and show control workflows between tour stops.",
       },
       {
         type: "media",
@@ -420,7 +420,7 @@ const projectsData = [
     id: "11",
     slug: "cultvr",
     hoverTitle: "CULT VR",
-    fullTitle: "Resonance at CultVR",
+    fullTitle: "Resonance at Cult VR: Presenting a Visual Portrait of Brainwaves",
     year: "2025",
     category: "Immersive experience / Public art",
     cover: getAsset("11-eeg.webp"),
@@ -432,7 +432,7 @@ const projectsData = [
     type: "split",
     mediaLayout: "row",
     label: "Brief",
-    body: "Resonance is a live experiment where brain activity shapes the environment in real time. Five participants sit on stage, their brainwaves projected as shifting states of focus, calm, or distraction. The audience witnesses these invisible patterns merge, fragment, and reform, creating a collective portrait of thought and feeling.",
+    body: "Resonance was a 45-minute live audiovisual performance at CultVR Lab in Cardiff exploring how human perception and culture filter sensory experience. Five audience participants took participated, turning their real-time cognitive states into an evolving dome-wide visual narrative.",
     media: [
       { src: "eeg-vertical2.mp4", kind: "video" },
       { src: "eeg-vertical1.mp4", kind: "video" },
@@ -446,7 +446,7 @@ const projectsData = [
       {
         type: "text",
         label: "Method",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was streamed, filtered, and mapped to generative visual parameters inside the dome, translating live cognitive states into responsive spatial projections.",
+        body: "Live EEG headsets streamed Alpha, Beta, Theta, and Delta brainwave frequencies into a real-time generative visual system, mapping distinct mental states—from reflective Theta drift to alert Beta focus—into pattern, pulse, motion, and intensity. Guided by spoken prompts moving from inward reflection to collective awareness, each chapter emerged directly from the participants' live neural activity to paint a portrait of their emotions.",
       },
       { type: "media",
        items: [
@@ -474,7 +474,7 @@ const projectsData = [
       {
         type: "split",
         label: "Brief",
-        body: "An interactive AR photo-booth app created for Espolòn Tequila. Users step in front of the camera to capture live face-tracked calavera portraits, personalize their shots with custom frames and brand slogans to send straight to their inbox.",
+        body: "A playful, interactive Halloween activation pop-up for Espolòn Tequila that transformed guests into living calavera-inspired illustrations.",
         media: {
           src: "espolon-app1.mp4",
           kind: "video",
@@ -504,15 +504,15 @@ const projectsData = [
       {
         type: "text",
         label: "Method",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
+        body: "A standalone macOS application was engineered to run a real-time AI face-tracking and mask-mapping pipeline capable of handling up to three guests simultaneously. Designed for unattended operation, the booth launches automatically, captures and archives guest portraits, and includes a hidden admin menu for on-site email customisation and system control.",
       },
     ],
   },
   {
     id: "13",
-    slug: "wind-sensor",
-    hoverTitle: "SXSW X NOTCH VFX",
-    fullTitle: "Generative art using wind sensor",
+    slug: "sxsw-london",
+    hoverTitle: "ECHO X SXSW LONDON",
+    fullTitle: "Connecting Gesture and Nature at SXSW London",
     year: "2025",
     category: "Public art / Immersive experience",
     cover: getAsset("13-sxsw.webp"),
@@ -521,7 +521,7 @@ const projectsData = [
       {
         type: "text",
         label: "Brief",
-        body: "Wind sensor for publis to sexdnjnflnzglkzjgklnglm  blxklkmhm, patterns merge, fragment, and reform, creating a collective portrait of thought and feeling.",
+        body: "An interactive installation presented at SXSW London 2025, Echo invited visitors to slow down and experience a tangible, real-time link between human gestures and the wider planet through a custom built wind sensor and weather data API.",
       },
      { type: "media",
       items: [
@@ -531,7 +531,7 @@ const projectsData = [
       {
         type: "split",
         label: "Method",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was streamed, filtered, and mapped to generative visual parameters inside the dome, translating live cognitive states into responsive spatial projections.",
+        body: "A 3D-printed dandelion housing a precision anemometer read breath velocity via an Arduino and Node.js backend, matching the reading to live global GPS coordinates through a public weather API. The returned location and climate data prompted AI-generated imagery and poetry, which were fed through TouchDesigner into Notch VFX to render reactive 4K particle and lighting visuals on a 3 × 2.4 m LED display.",
         media: { src: "sxsw-render.mp4", kind: "video" },
       },
      {
@@ -562,7 +562,7 @@ const projectsData = [
       {
         type: "text",
         label: "Brief",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
+        body: "A permanent curved LED installation inside Manchester Airport's VIP Escape Lounge, created to soften the pace of travel with a calm, shifting composition of light and motion. Inspired by Manchester's industrial heritage and global connections, the visuals subtly evoke aircraft contrails, canal ripples, and rising steam.",
       },
       { 
         type: "media",
@@ -573,7 +573,7 @@ const projectsData = [
       {
         type: "text",
         label: "Method",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was streamed, filtered, and mapped to generative visual parameters inside the dome, translating live cognitive states into responsive spatial projections.",
+        body: "Animations built in TouchDesigner are mapped via MadMapper to a curved LED wall and back-bar array, running autonomously on a rack-mounted Mac Studio with automated daily power cycles. To guarantee long-term reliability without depending on the airport's Wi-Fi gateway, the lighting network was re-engineered from Art-Net unicast to broadcast—ensuring uninterrupted, flicker-free playback across all controllers.",
       },
       { type: "media",
        items: [
@@ -606,7 +606,7 @@ const projectsData = [
       {
         type: "text",
         label: "Brief",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
+        body: "Festive architectural lighting and animated LED displays for Harrods' iconic Christmas windows in London, alongside a bespoke 9 m Valentino Christmas tree glowing in signature Valentino Pink. Each window required its own tailored rhythm to complement the luxury brand inside while contributing to a cohesive facade.",
       },
       { type: "media",
         items: [
@@ -621,7 +621,7 @@ const projectsData = [
       {
         type: "split",
         label: "Method",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was streamed, filtered, and mapped to generative visual parameters inside the dome, translating live cognitive states into responsive spatial projections.",
+        body: "Custom LED strip choreography and pixel-mapped animations were programmed across individual window displays and the 9 m tree structure. Lighting sequences—including sweeping bottom-to-top ascents and layered shimmer patterns—were tuned for high visual clarity from street level throughout the winter season.",
         media: { src: "harrods-tree.mp4", kind: "video" },
       },
       { 
@@ -654,7 +654,7 @@ const projectsData = [
       {
         type: "text",
         label: "Brief",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
+        body: "Theatrical projection visuals for Lapland UK, an immersive winter experience designed to create unforgettable, storybook moments for children and families. Centered around a dramatic arched portal, the visuals framed live performances as guests crossed into the magical world.",
       },
       {
         type: "media",
@@ -672,7 +672,7 @@ const projectsData = [
       {
         type: "split",
         label: "Method",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was streamed, filtered, and mapped to generative visual parameters inside the dome, translating live cognitive states into responsive spatial projections.",
+        body: "Bespoke door animations and spatial projection simulations were developed to sit seamlessly alongside physical set pieces, animatronics, and atmospheric fog effects. Timing and visual density were carefully calibrated so the projections enhanced the live performers without overpowering the tactile magic of the room.",
         media: { src: "lapland-diagram.jpeg", kind: "image", alt: "Projection simulation with rigging detail." },
       },
       { type: "media",
@@ -705,7 +705,7 @@ const projectsData = [
         {
         type: "text",
         label: "Brief",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
+        body: "A continuing collaboration with Boiler Room, brininging live visuals, LED, and laser productions to music fans. Each event demands a distinct visual identity tailored to the venue's architecture and the energy of the lineup.",
       },
         { type: "media",
          items: [
@@ -716,7 +716,7 @@ const projectsData = [
       {
         type: "text",
         label: "Method",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was streamed, filtered, and mapped to generative visual parameters inside the dome, translating live cognitive states into responsive spatial projections.",
+        body: "Across multiple formats and crowd scales, bespoke media server systems, visual content, and live laser/LED control are designed to respond directly to each performer's set. From intimate club spaces to large-scale outdoor festival stages, media setup utilises TouchDesigner's flexibility.",
       },
         { type: "media",
          items: [
@@ -739,7 +739,7 @@ const projectsData = [
       {
         type: "text",
         label: "Brief",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
+        body: "A warm, festive window installation for Jo Malone London's Regent Street flagship store, framing the holiday displays with a glowing architectural LED arch. The design balanced classic luxury retail elegance with subtle, eye-catching motion for passing shoppers.",
       },
       {
         type: "media",
@@ -755,7 +755,7 @@ const projectsData = [
         type: "split",
         mediaLayout: "row",
         label: "Method",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was st",
+        body: "A custom-wired arch housing 160 warm cabochon LED bulbs was driven by a compact playback computer, four decoder units, and dedicated power supplies. Lighting animations programmed to deliver smooth, inviting warmth across both daytime and evening viewing conditions.",
         media: [
           {
             src: "jomalone-panels.jpg",
@@ -792,7 +792,7 @@ const projectsData = [
       {
         type: "text",
         label: "Brief",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
+        body: "An interactive, kinetic pop-up installation at Selfridges celebrating the collaboration between Charlotte Tilbury and Disney's 100th anniversary. Designed to draw footfall and spark playful engagement, the centrepiece invited shoppers to step into a fun, prize-giving beauty experience.",
       },
       { type: "media",
          items: [
@@ -803,7 +803,7 @@ const projectsData = [
       {
         type: "text",
         label: "Method",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was streamed, filtered, and mapped to generative visual parameters inside the dome, translating live cognitive states into responsive spatial projections.",
+        body: "Centered around a suspended, oversized Magic Cream pot framed by illuminated arches, the installation paired coin-triggered mechanical activation with synchronized audio and lighting cues. Dropping a gold token initiated a theatrical reveal sequence, turning a retail touchpoint into a memorable, shareable moment.",
       },
        { type: "media",
          items: [
@@ -826,7 +826,7 @@ const projectsData = [
       {
         type: "text",
         label: "Brief",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
+        body: "A Y2K-inspired visual environment for Spotify's 2023 Ice Spice afterparty, combining stage-style LED architecture with an interactive photo-op space. Built around a glowing hexagonal structure and dual LED pillars, the setup gave guests a high-energy, social-ready backdrop throughout the night.",
       },
         { type: "media",
          items: [
@@ -836,7 +836,7 @@ const projectsData = [
       {
         type: "text",
         label: "Method",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was streamed, filtered, and mapped to generative visual parameters inside the dome, translating live cognitive states into responsive spatial projections.",
+        body: "Ten to twenty bespoke VJ loops were created for the hexagonal booth and flanking LED pillars, paired with a TouchDesigner-driven interactive system integrating infrared sensors and a live camera feed with real-time visual effects.",
       },
         { type: "media",
          items: [
@@ -862,7 +862,7 @@ const projectsData = [
       {
         type: "text",
         label: "Brief",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
+        body: "Live laser design and show control for Patrick Topping's Trick label takeover at London's iconic Printworks venue. Set within the cavernous Press Halls beneath cloud-shaped overhead rigging, the production amplified the raw, high-energy atmosphere of the night.",
       },
        {
         type: "media",
@@ -876,7 +876,7 @@ const projectsData = [
       {
         type: "text",
         label: "Method",
-        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was streamed, filtered, and mapped to generative visual parameters inside the dome, translating live cognitive states into responsive spatial projections.",
+        body: "Precision laser choreography was programmed and operated live in TouchDesigner to cut through the industrial architecture and interact with the suspended cloud structures. The visual pacing tracked the build-ups and drops of the lineup, turning the scale of the hall into a responsive light instrument.",
       },
        { type: "media",
         items: [
