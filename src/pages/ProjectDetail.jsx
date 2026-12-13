@@ -30,6 +30,10 @@ function ProjectDetail() {
 
   // Close lightbox with Escape key
   useEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+  }, [slug]);
+  
+  useEffect(() => {
     const handleKeyDown = (e) => {
       if (e.key === "Escape") setLightboxImage(null);
     };
