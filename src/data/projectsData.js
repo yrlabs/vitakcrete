@@ -819,7 +819,7 @@ const projectsData = [
     year: "2023",
     category: "Brand activation / Immersive experience",
     cover: getAsset("20-icespice.webp"),
-    hero: getAsset("icespice-img2.jpeg"),
+    hero: getAsset("icespice-logo-visual.webp"),
     media: [],
       blocks: [
       {
@@ -829,7 +829,7 @@ const projectsData = [
       },
         { type: "media",
          items: [
-           { src: "icespice-logo-visual.jpeg", kind: "image", alt: "Variations of logo layout for an immersive LED installation."},
+           { src: "icespice-logo-visual.webp", kind: "image", alt: "Variations of logo layout for an immersive LED installation."},
            ],
         },
       {
@@ -840,8 +840,8 @@ const projectsData = [
         { type: "media",
          items: [
            { src: "icespice-img1.jpg", kind: "image", alt: "Ice Spice stands inside a 360-degree LED installation." },
-           { src: "icespice-img3.jpeg", kind: "image", alt: "Two women posing inside a 360-degree LED installation." },
-           { src: "icespice-img4.jpeg", kind: "image", alt: "A crowd gathered inside a 360-degree LED installation." },
+           { src: "icespice-img3.jpeg", kind: "image", alt: "A woman posing inside a 360-degree LED installation." },
+           { src: "icespice-img2.jpeg", kind: "image", alt: "Two women posing inside a 360-degree LED installation." },
            ],
         },
     ],
