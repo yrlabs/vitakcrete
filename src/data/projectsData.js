@@ -194,7 +194,7 @@ const projectsData = [
          type: "media",
          items: [
            { src: "boss-lines1.mp4", kind: "video" },
-           { src: "boss-still1.jpg", kind: "image" }
+           { src: "boss-still1.jpg", kind: "image", alt: "A large room with walls and floor covered in projected red, white, and black stripes, featuring a central bar and lounge furniture.", caption: "Image:", captionLink: {label: "Hugo Boss", url: "https://group.hugoboss.com/en/newsroom/stories/boss-one-bodywear"}, },
            ],
        },
        ],
@@ -554,7 +554,7 @@ const projectsData = [
     id: "14",
     slug: "manchester-airport",
     hoverTitle: "MANCHESTER AIRPORT",
-    fullTitle: "Manchester Airport Escape Lounge Flight in Light",
+    fullTitle: "Manchester Airport Escape Lounges Flight in Light",
     year: "2026",
     category: "Public art",
     cover: getAsset("14-manchesterairport.webp"),
@@ -577,7 +577,7 @@ const projectsData = [
       },
       { type: "media",
        items: [
-         { src: "manchester-led1.webp", kind: "image", alt: "Curved LED wall in airport lounge." },
+         { src: "manchester-led1.webp", kind: "image", alt: "Curved LED wall in airport lounge.", caption: "Image:", captionLink: {label: "Escape Lounges", url: "https://escapelounges.com/uk/airport-lounges/manchester/terminal-2/executive/artists/"}, },
          ],
       },
       { type: "media",
