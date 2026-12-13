@@ -291,7 +291,7 @@ const projectsData = [
       {
         type: "media",
         items: [ 
-          { src: "https://www.youtube.com/embed/vOqAQeIGPaY?rel=0", alt: "Nissan e-POWER 100,000 sales milestone projection mapping film" },
+          { src: "https://www.youtube.com/embed/vOqAQeIGPaY?rel=0", alt: "Nissan e-POWER 100,000 sales milestone projection mapping making film." },
             ],
       },
       {
@@ -769,6 +769,46 @@ const projectsData = [
        items: [
          { src: "jomalone-night.mp4", kind: "video"},
          ],
+      },
+    ],
+  },
+  {
+    id: "19",
+    slug: "selfridges",
+    hoverTitle: "Selfridges X Charlotte Tilbury",
+    fullTitle: "Animatronics for Charlotte Tilbury Pop Up at Selfridges",
+    year: "2023",
+    category: "Brand activation / Public Art",
+    cover: getAsset("19-charlottetilbury.webp"), 
+    hero: getAsset("charlottetilbury-selfridges1.webp"),
+     media: [],
+      blocks: [
+      {
+        type: "media",
+        items: [ 
+          { src: "https://youtu.be/ZMKd1qv90C0?si=sGdGBUk9Jr1DBW3z", alt: "Charlotte Tilbury and Disney100 collaboration at Selfridges: promotion film." },
+            ],
+        },
+      {
+        type: "text",
+        label: "Brief",
+        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu",
+      },
+      { type: "media",
+         items: [
+           { src: "charlottetilbury-img1.jpg", kind: "image", alt: "A glowing “Make Your Beauty Dreams Come True” arch frames a giant lotion pot in a department store display, creating a playful, glamorous mood."},
+           { src: "charlottetilbury-coin.mp4", kind: "video" },
+       ],
+      },
+      {
+        type: "text",
+        label: "Method",
+        body: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Real-time EEG data from five headsets was streamed, filtered, and mapped to generative visual parameters inside the dome, translating live cognitive states into responsive spatial projections.",
+      },
+       { type: "media",
+         items: [
+           { src: "charlottetilbury-window.jpg", kind: "image", alt: "Shoppers browse a bright beauty store behind glass; glowing gold arches, elegant displays and warm lighting create a lively atmosphere." },
+       ],
       },
     ],
   },
