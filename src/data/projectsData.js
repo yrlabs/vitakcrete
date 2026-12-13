@@ -780,7 +780,6 @@ const projectsData = [
     year: "2023",
     category: "Brand activation / Public Art",
     cover: getAsset("19-charlottetilbury.webp"), 
-    hero: getAsset("charlottetilbury-selfridges1.webp"),
      media: [],
       blocks: [
       {
