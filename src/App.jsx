@@ -12,7 +12,7 @@ const ProjectDetail = lazy(() => import("./pages/ProjectDetail"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 
 const App = () => {
-  const HIDE_SITE = true;
+  const HIDE_SITE = false;
 
   if (HIDE_SITE) {
     return (
