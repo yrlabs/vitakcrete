@@ -5,7 +5,7 @@ const logEntries = [
     context: "Presentation · TouchDesigner London Summer 2025",
     title: "Projection Simulator with TouchDesigner",
     summary:
-      "An invited session demonstrating a previsualization, prototyping, and live show planning tool I developed with TouchDesigner.",
+      "An invited session demonstrating a previsualisation, prototyping, and live show planning tool I developed with TouchDesigner.",
     paragraphs: [
       "During the first ever official TouchDesigner event in London, I shared a breakdown of the projection simulator tool I developed as part of the research and design project commissioned by the Ministry of Culture, Sports and Tourism of South Korea.",
     ],
@@ -27,10 +27,12 @@ const logEntries = [
     context: "Workshop · ABTT Theatre Show",
     title: "Interactive Media Systems for Stage & Scenography",
     summary:
-      "A hands-on technical workshop examining practical applications of real-time generative visuals and live tracking technologies in theatre design.",
+      "A live demonstration at the ABTT Theatre Show exploring how mobile 3D scanning and Unreal Engine can streamline pre-visualisation and spatial planning for theatre.",
     paragraphs: [
-      "Presented at the Association of British Theatre Technicians (ABTT), this session bridged the gap between conventional stage management workflows and node-based real-time media servers.",
-      "Participants explored cue-driven generative environments, live performer tracking, and collaborative workflows between lighting designers, scenographers, and media technologists.",
+  "Representing BA Theatre Design at Wimbledon College of Arts, I led a live demonstration at the 2025 ABTT(Association of British Theatre Technicians) Theatre Show titled <em>3D Scanning for Theatre: From Mobile to Unreal Engine</em>. The session looked at how accessible, mobile-first 3D capture tools can bridge physical stagecraft and real-time digital workflows without requiring specialist studio rigs.",
+  "I walked attendees through the end-to-end pipeline using Polycam, covering both iOS LiDAR scanning and standard photogrammetry to capture props, performers, and interior or exterior spaces. After a hands-on scanning exercise focused on capture technique—coverage angles, image counts, and avoiding overlap—we looked at cleaning up models and exporting them as meshes, point clouds, and 2D floor plans.",
+  "From there, the demonstration moved into Unreal Engine to show how scanned real-world assets hold up in live production contexts, including projection mapping onto sculpted scenic elements and checking rigging clearances and lighting levels. The aim was to show how a single shared 3D scan can serve an entire production team: directors pre-visualising blocking and mood, set designers testing scale and materials, lighting designers plotting rigging and shadow angles before load-in, and engineers mapping out cabling routes and loading points using integrated measurements.",
+  "Contributing to UAL’s presence at an event that draws over 3,000 technical theatre specialists and practitioners each year, the session showcased how the college is integrating accessible, real-time digital workflows into its performance design teaching."
     ],
   },
   {
