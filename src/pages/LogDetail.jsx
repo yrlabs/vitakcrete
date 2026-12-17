@@ -78,6 +78,18 @@ function LogDetail() {
             />
           </div>
         )}
+        {entry.images && entry.images.length > 0 && (
+          <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem", marginTop: "2.5rem" }}>
+            {entry.images.map((filename, index) => (
+              <img
+                key={index}
+                src={`${import.meta.env.BASE_URL}images/${filename}`}
+                alt={`${entry.title} ${index + 1}`}
+                style={{ width: "100%", height: "auto", display: "block" }}
+              />
+            ))}
+          </div>
+        )}
       </motion.article>
       <Footer />
     </div>
