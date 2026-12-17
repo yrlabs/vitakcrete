@@ -15,16 +15,18 @@ const logEntries = [
   {
     slug: "drawing-performance",
     year: "2024-25",
-    context: "Workshop · Collaboration",
+    context: "R&D · Collaboration",
     title: "Movement and Creative Technology: Drawing Performance Project",
     summary:
-      "A collaborative creative session exploring generative art through body movement and technology.",
+      "A series of cross-disciplinary R&D collaborations with visual artist Lucy Algar and choreographer Sung Im Her, translating live drawing, dance, and sound into real-time generative visuals.",
     paragraphs: [
-      "During the first ever official TouchDesigner event in London, I shared a breakdown of the projection simulator tool I developed as part of the research and design project commissioned by the Ministry of Culture, Sports and Tourism of South Korea.",
-    ],
+    "Over several experimental sessions, I collaborated with visual artist and scenographer <a href='https://www.lucyalgar.com/' target='_blank' rel='noopener noreferrer'>Lucy Algar</a> and choreographer and dancer <a href='https://www.sungimher.com/' target='_blank' rel='noopener noreferrer'>Sung Im Her</a> to explore how physical gesture, live mark-making, and real-time digital systems can respond to one another.",
+    "Rather than working toward a fixed stage production, these sessions functioned as open-ended artistic R&D—linking live drawing, electronic sound synthesis, and improvised movement across both indoor and outdoor settings. Using real-time visual processing, I translated body movements alongside the live audio and drawing feeds into reactive particle systems and painterly digital forms.",
+    "Working outside of commercial briefs gave us space to test the friction between analogue expression and computational tools—treating the software not as a backdrop, but as an active, responsive partner in a live improvisation."
+  ],
   },
   {
-    slug: "abtt-theatre-systems",
+    slug: "abtt-theatre",
     year: "2025",
     context: "Workshop",
     title: "ABTT Theatre Show 2025 presentation: Real-Time 3D Workflows for Theatre",
@@ -39,7 +41,7 @@ const logEntries = [
   },
   {
     slug: "sedition",
-    year: "2023",
+    year: "2023-",
     context: "Artist profile · Interview",
     title: "Represented by Sedition",
     summary:
