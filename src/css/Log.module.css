@@ -114,3 +114,13 @@
     padding: 20px;
   }
 }
+.paragraph a {
+  color: #93c5fd;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.2s ease;
+}
+
+.paragraph a:hover {
+  color: #7dd3fc;
+}
