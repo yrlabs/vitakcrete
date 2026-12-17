@@ -42,11 +42,13 @@ function LogDetail() {
           {entry.year} · {entry.context}
         </div>
         <h1 className={LogCSS.articleTitle}>{entry.title}</h1>
-        <div className={LogCSS.body}>
+       <div className={LogCSS.body}>
           {entry.paragraphs.map((text, index) => (
-            <p key={index} className={LogCSS.paragraph}>
-              {text}
-            </p>
+            <p
+              key={index}
+              className={LogCSS.paragraph}
+              dangerouslySetInnerHTML={{ __html: text }}
+            />
           ))}
         </div>
       </motion.article>
