@@ -51,6 +51,33 @@ function LogDetail() {
             />
           ))}
         </div>
+        {entry.vimeoId && (
+          <div
+            style={{
+              position: "relative",
+              paddingBottom: "56.25%",
+              height: 0,
+              overflow: "hidden",
+              marginTop: "2.5rem",
+            }}
+          >
+            <iframe
+              src={`https://player.vimeo.com/video/${entry.vimeoId}`}
+              style={{
+                position: "absolute",
+                top: 0,
+                left: 0,
+                width: "100%",
+                height: "100%",
+                border: 0,
+              }}
+              referrerPolicy="strict-origin-when-cross-origin"
+              allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+              allowFullScreen
+              title={entry.title}
+            />
+          </div>
+        )}
       </motion.article>
       <Footer />
     </div>
