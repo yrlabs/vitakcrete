@@ -82,3 +82,25 @@
         font-size: 1.2em;
     }
 }
+.actionsRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 1.5rem;
+}
+
+.actionsRow .contactButton {
+  margin-top: 0;
+}
+
+.socialLink {
+  color: rgba(255, 255, 255, 0.7);
+  display: inline-flex;
+  align-items: center;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.socialLink:hover {
+  color: #ffffff;
+  transform: translateY(-1px);
+}
