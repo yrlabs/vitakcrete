@@ -24,8 +24,8 @@ const logEntries = [
   {
     slug: "abtt-theatre-systems",
     year: "2025",
-    context: "Workshop · ABTT Theatre Show",
-    title: "Interactive Media Systems for Stage & Scenography",
+    context: "Workshop",
+    title: "ABTT Theatre Show 2025 presentation: Real-Time 3D Workflows for Theatre",
     summary:
       "A live demonstration at the ABTT Theatre Show exploring how mobile 3D scanning and Unreal Engine can streamline pre-visualisation and spatial planning for theatre.",
     paragraphs: [
@@ -38,13 +38,14 @@ const logEntries = [
   {
     slug: "sedition",
     year: "2023",
-    context: "Presentation · Interview",
+    context: "Artist profile · Interview",
     title: "Sedition",
     summary:
-      "An in-depth interview following the launch of my works on Sedition, a global auction platform for digital art.",
+      "An artist profile and interview with Sedition, following the release of a series of independent visual studies.",
+    vimeoId: "684259667?h=7bce861b6c",
     paragraphs: [
-      "Presented at the Association of British Theatre Technicians (ABTT), this session bridged the gap between conventional stage management workflows and node-based real-time media servers.",
-      "Participants explored cue-driven generative environments, live performer tracking, and collaborative workflows between lighting designers, scenographers, and media technologists.",
+    "Alongside my commercial and live production work, I released a small selection of independent digital studies on <a href='https://seditionart.com/users/237803' target='_blank' rel='noopener noreferrer'>Sedition</a>, a curated platform for limited-edition digital art.",
+    "To accompany the release, Sedition recorded a video interview looking at the ideas and technical processes behind the works, and how my background in real-time visuals and stage technology informs smaller, self-initiated pieces. You can view the listed editions on <a href='https://seditionart.com/users/237803' target='_blank' rel='noopener noreferrer'>my Sedition profile</a>, or watch the full interview below."
     ],
   },
 ];
