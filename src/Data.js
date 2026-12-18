@@ -2,7 +2,7 @@ const Data = {
   WebsiteTitle: "Youngjun Chang | Works",
   HeaderTitle: "Vitakcrete",
   FooterText: "© 2026 Youngjun Chang. All rights reserved.",
-  AboutEmail: "Your Email Address",
+  AboutEmail: "vitakcrete@gmail.com",
   AboutEmailSubject: "Subject of the Email",
   AboutHeading: "About Me",
   AboutTextParagraph1:
