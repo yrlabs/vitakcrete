@@ -49,6 +49,19 @@ function LogDetail() {
                 className={LogCSS.paragraph}
                 dangerouslySetInnerHTML={{ __html: text }}
               />
+              {entry.inlineImages?.[index] && (
+                <img
+                  src={`${import.meta.env.BASE_URL}images/${entry.inlineImages[index]}`}
+                  alt={`${entry.title} ${index + 1}`}
+                  style={{
+                    width: "100%",
+                    height: "auto",
+                    display: "block",
+                    borderRadius: "4px",
+                    margin: "2rem 0",
+                  }}
+                />
+              )}
               {entry.inlineVideos?.[index] && (
                 <video
                   src={`${import.meta.env.BASE_URL}images/${entry.inlineVideos[index]}`}
@@ -102,6 +115,30 @@ function LogDetail() {
                 src={`${import.meta.env.BASE_URL}images/${filename}`}
                 alt={`${entry.title} ${index + 1}`}
                 style={{ width: "100%", height: "auto", display: "block" }}
+              />
+            ))}
+          </div>
+        )}
+        {entry.imageRow && entry.imageRow.length > 0 && (
+          <div
+            style={{
+              display: "grid",
+              gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))",
+              gap: "1rem",
+              marginTop: "2.5rem",
+            }}
+          >
+            {entry.imageRow.map((filename, index) => (
+              <img
+                key={index}
+                src={`${import.meta.env.BASE_URL}images/${filename}`}
+                alt={`${entry.title} ${index + 1}`}
+                style={{
+                  width: "100%",
+                  height: "auto",
+                  display: "block",
+                  borderRadius: "4px",
+                }}
               />
             ))}
           </div>
