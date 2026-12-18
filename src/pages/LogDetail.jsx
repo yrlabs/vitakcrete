@@ -6,6 +6,21 @@ import Footer from "../components/Footer";
 import LogCSS from "../css/Log.module.css";
 import logEntries from "../data/logData";
 
+const mediaModules = import.meta.glob(
+  "../assets/images/*.{webp,png,jpg,jpeg,gif,mp4,mov,webm,WEBP,PNG,JPG,JPEG,MP4}",
+  {
+    eager: true,
+    import: "default",
+  }
+);
+
+const getMediaUrl = (filename) => {
+  const match = Object.entries(mediaModules).find(([path]) =>
+    path.endsWith(`/${filename}`)
+  );
+  return match ? match[1] : `${import.meta.env.BASE_URL}images/${filename}`;
+};
+
 const articleVariants = {
   hidden: { opacity: 0, y: 24 },
   visible: {
@@ -51,7 +66,7 @@ function LogDetail() {
               />
               {entry.inlineImages?.[index] && (
                 <img
-                  src={`${import.meta.env.BASE_URL}images/${entry.inlineImages[index]}`}
+                  src={getMediaUrl(entry.inlineImages[index])}
                   alt={`${entry.title} ${index + 1}`}
                   style={{
                     width: "100%",
@@ -64,7 +79,7 @@ function LogDetail() {
               )}
               {entry.inlineVideos?.[index] && (
                 <video
-                  src={`${import.meta.env.BASE_URL}images/${entry.inlineVideos[index]}`}
+                  src={getMediaUrl(entry.inlineVideos[index])}
                   controls
                   playsInline
                   preload="metadata"
@@ -112,7 +127,7 @@ function LogDetail() {
             {entry.images.map((filename, index) => (
               <img
                 key={index}
-                src={`${import.meta.env.BASE_URL}images/${filename}`}
+                src={getMediaUrl(filename)}
                 alt={`${entry.title} ${index + 1}`}
                 style={{ width: "100%", height: "auto", display: "block" }}
               />
@@ -131,7 +146,7 @@ function LogDetail() {
             {entry.imageRow.map((filename, index) => (
               <img
                 key={index}
-                src={`${import.meta.env.BASE_URL}images/${filename}`}
+                src={getMediaUrl(filename)}
                 alt={`${entry.title} ${index + 1}`}
                 style={{
                   width: "100%",
@@ -148,7 +163,7 @@ function LogDetail() {
             {entry.videos.map((filename, index) => (
               <video
                 key={index}
-                src={`${import.meta.env.BASE_URL}images/${filename}`}
+                src={getMediaUrl(filename)}
                 controls
                 playsInline
                 preload="metadata"
