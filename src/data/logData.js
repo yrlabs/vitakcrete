@@ -46,6 +46,7 @@ const logEntries = [
   "From there, the demonstration moved into Unreal Engine to show how scanned real-world assets hold up in live production contexts, including projection mapping onto sculpted scenic elements and checking rigging clearances and lighting levels. The aim was to show how a single shared 3D scan can serve an entire production team: directors pre-visualising blocking and mood, set designers testing scale and materials, lighting designers plotting rigging and shadow angles before load-in, and engineers mapping out cabling routes and loading points using integrated measurements.",
   "Contributing to UAL’s presence at an event that draws over 3,000 technical theatre specialists and practitioners each year, the session showcased how the college is integrating accessible, real-time digital workflows into its performance design teaching."
     ],
+    images: ["abtt-pass.webp"],
   },
   {
     slug: "sedition",
