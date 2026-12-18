@@ -7,10 +7,14 @@ const logEntries = [
     summary:
       "An invited presentation at Derivative’s first organised TouchDesigner meetup in London, demonstrating a custom projection mapping simulator built for pre-visualisation and live show planning.",
     paragraphs: [
-    "Invited as one of five 30-minute presenters at Derivative’s first organised <a href='https://derivative.ca/event/touchdesigner-event-london-summer-2025/71917' target='_blank' rel='noopener noreferrer'>TouchDesigner Event</a> in London, I presented <em>Projection Simulator with TouchDesigner</em>—a standalone pre-visualisation and prototyping tool built entirely inside TouchDesigner.",
-    "Developed for the Ministry of Culture, Sports and Tourism of South Korea, the simulator allows artists, designers, and technicians to test complex projection environments before anything is physically rigged on site. It brings together a timeline editor, cue sheet management, audio and transition tools, and a dedicated lighting module—complete with fixture inventories, channel dimmers, and keyframe animation—so teams can iterate freely without needing access to the physical venue.",
-    "During the live walkthrough, I demonstrated how the system previews projection coverage, scale, and lighting cues across orthographic, top-down, and audience-perspective views in real time. I also unpacked the practical challenges of building a full show-control interface from the ground up inside a node-based environment, focusing on how to keep a technically dense pipeline intuitive enough for creative flow."
-  ],
+      "Invited as one of five 30-minute presenters at Derivative’s first organised <a href='https://derivative.ca/event/touchdesigner-event-london-summer-2025/71917' target='_blank' rel='noopener noreferrer'>TouchDesigner Event</a> in London, I presented <em>Projection Simulator with TouchDesigner</em>—a standalone pre-visualisation and prototyping tool built entirely inside TouchDesigner.",
+      "Developed for the Ministry of Culture, Sports and Tourism of South Korea, the simulator allows artists, designers, and technicians to test complex projection environments before anything is physically rigged on site. It brings together a timeline editor, cue sheet management, audio and transition tools, and a dedicated lighting module—complete with fixture inventories, channel dimmers, and keyframe animation—so teams can iterate freely without needing access to the physical venue.",
+      "During the live walkthrough, I demonstrated how the system previews projection coverage, scale, and lighting cues across orthographic, top-down, and audience-perspective views in real time. I also unpacked the practical challenges of building a full show-control interface from the ground up inside a node-based environment, focusing on how to keep a technically dense pipeline intuitive enough for creative flow."
+    ],
+    inlineImages: {
+      0: "tdlondon-1.webp",
+    },
+    imageRow: ["tdlondon-2.webp", "tdlondon-nana.webp"],
   },
   {
     slug: "drawing-performance",
@@ -20,10 +24,14 @@ const logEntries = [
     summary:
       "A series of cross-disciplinary R&D collaborations with visual artist Lucy Algar and choreographer Sung Im Her, translating live drawing, dance, and sound into real-time generative visuals.",
     paragraphs: [
-    "Over several experimental sessions, I collaborated with visual artist and scenographer <a href='https://www.lucyalgar.com/' target='_blank' rel='noopener noreferrer'>Lucy Algar</a> and choreographer and dancer <a href='https://www.sungimher.com/' target='_blank' rel='noopener noreferrer'>Sung Im Her</a> to explore how physical gesture, live mark-making, and real-time digital systems can respond to one another.",
-    "Rather than working toward a fixed stage production, these sessions functioned as open-ended artistic R&D—linking live drawing, electronic sound synthesis, and improvised movement across both indoor and outdoor settings. Using real-time visual processing, I translated body movements alongside the live audio and drawing feeds into reactive particle systems and painterly digital forms.",
-    "Working outside of commercial briefs gave us space to test the friction between analogue expression and computational tools—treating the software not as a backdrop, but as an active, responsive partner in a live improvisation."
-  ],
+      "Over several experimental sessions, I collaborated with visual artist and scenographer <a href='https://www.lucyalgar.com/' target='_blank' rel='noopener noreferrer'>Lucy Algar</a> and choreographer and dancer <a href='https://www.sungimher.com/' target='_blank' rel='noopener noreferrer'>Sung Im Her</a> to explore how physical gesture, live mark-making, and real-time digital systems can respond to one another.",
+      "Rather than working toward a fixed stage production, these sessions functioned as open-ended artistic R&D—linking live drawing, electronic sound synthesis, and improvised movement across both indoor and outdoor settings. Using real-time visual processing, I translated body movements alongside the live audio and drawing feeds into reactive particle systems and painterly digital forms.",
+      "Working outside of commercial briefs gave us space to test the friction between analogue expression and computational tools—treating the software not as a backdrop, but as an active, responsive partner in a live improvisation."
+    ],
+    inlineVideos: {
+      0: "batd-dance-collab-2.mp4",
+    },
+    videos: ["batd-dance-collab-3.mp4"],
   },
   {
     slug: "abtt-theatre",
