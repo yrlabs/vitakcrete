@@ -14,7 +14,7 @@ const logEntries = [
     inlineImages: {
       0: "tdlondon-1.webp",
     },
-    imageRow: ["tdlondon-2.webp", "tdlondon-nana.webp"],
+    images: ["tdlondon-2.webp", "tdlondon-nana.webp"],
   },
   {
     slug: "drawing-performance",
