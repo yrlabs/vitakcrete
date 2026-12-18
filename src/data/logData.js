@@ -18,7 +18,7 @@ const logEntries = [
   },
   {
     slug: "drawing-performance",
-    year: "2024-25",
+    year: "2024 / 2025",
     context: "R&D · Collaboration",
     title: "Movement and Creative Technology: Drawing Performance Project",
     summary:
