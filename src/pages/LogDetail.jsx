@@ -42,13 +42,29 @@ function LogDetail() {
           {entry.year} · {entry.context}
         </div>
         <h1 className={LogCSS.articleTitle}>{entry.title}</h1>
-       <div className={LogCSS.body}>
+        <div className={LogCSS.body}>
           {entry.paragraphs.map((text, index) => (
-            <p
-              key={index}
-              className={LogCSS.paragraph}
-              dangerouslySetInnerHTML={{ __html: text }}
-            />
+            <React.Fragment key={index}>
+              <p
+                className={LogCSS.paragraph}
+                dangerouslySetInnerHTML={{ __html: text }}
+              />
+              {entry.inlineVideos?.[index] && (
+                <video
+                  src={`${import.meta.env.BASE_URL}images/${entry.inlineVideos[index]}`}
+                  controls
+                  playsInline
+                  preload="metadata"
+                  style={{
+                    width: "100%",
+                    height: "auto",
+                    display: "block",
+                    borderRadius: "4px",
+                    margin: "2rem 0",
+                  }}
+                />
+              )}
+            </React.Fragment>
           ))}
         </div>
         {entry.vimeoId && (
@@ -86,6 +102,20 @@ function LogDetail() {
                 src={`${import.meta.env.BASE_URL}images/${filename}`}
                 alt={`${entry.title} ${index + 1}`}
                 style={{ width: "100%", height: "auto", display: "block" }}
+              />
+            ))}
+          </div>
+        )}
+        {entry.videos && entry.videos.length > 0 && (
+          <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem", marginTop: "2.5rem" }}>
+            {entry.videos.map((filename, index) => (
+              <video
+                key={index}
+                src={`${import.meta.env.BASE_URL}images/${filename}`}
+                controls
+                playsInline
+                preload="metadata"
+                style={{ width: "100%", height: "auto", display: "block", borderRadius: "4px" }}
               />
             ))}
           </div>
